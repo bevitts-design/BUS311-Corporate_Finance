@@ -1,8 +1,27 @@
 const practice = document.querySelector('[data-practice]');
 const progress = document.querySelector('[data-practice-progress]');
+const reset = document.querySelector('[data-practice-reset]');
 const total = practice.querySelectorAll('[data-question]').length;
 let answered = 0;
 progress.hidden = false;
+reset.hidden = false;
+
+function updateProgress() {
+  progress.textContent = `${answered} of ${total} answered`;
+}
+
+reset.addEventListener('click', () => {
+  for (const button of practice.querySelectorAll('button[data-choice][data-result]')) {
+    button.setAttribute('aria-pressed', 'false');
+    delete button.dataset.result;
+  }
+  for (const feedback of practice.querySelectorAll('[data-feedback][data-result]')) {
+    feedback.replaceChildren();
+    delete feedback.dataset.result;
+  }
+  answered = 0;
+  updateProgress();
+});
 
 practice.addEventListener('click', (event) => {
   const button = event.target.closest('button[data-choice]');
@@ -18,7 +37,7 @@ practice.addEventListener('click', (event) => {
 
   if (!feedback.hasChildNodes()) {
     answered += 1;
-    progress.textContent = `${answered} of ${total} answered`;
+    updateProgress();
   }
 
   for (const option of question.querySelectorAll('button[data-choice]')) {

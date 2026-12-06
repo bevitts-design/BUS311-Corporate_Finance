@@ -1,49 +1,4 @@
 {
-  "introduction": [
-    {
-      "type": "text",
-      "text": "Use this guide to review the 11 Fall 2026 lessons. The module reviews connect classroom ideas to the student workbooks and show how to set up the key formulas. Use the practice questions to test your reasoning."
-    },
-    {
-      "type": "heading",
-      "text": "Where to start"
-    },
-    {
-      "type": "text",
-      "text": "M09–M11 were reserved for review and assessment in the Fall 2026 course pathway. Use Canvas for instructor directions on final-exam coverage and format."
-    },
-    {
-      "type": "heading",
-      "text": "How to study with the files"
-    },
-    {
-      "type": "item",
-      "text": "1. Open the linked slides and predict the direction of the result before looking at the calculation."
-    },
-    {
-      "type": "item",
-      "text": "2. Rebuild one calculation in a copy of the student workbook. Label the units, dates, inputs, and cash-flow signs. Keep full precision in formulas and round the displayed result."
-    },
-    {
-      "type": "item",
-      "text": "3. Explain the result in one sentence. Name the decision, the financial evidence supporting it, and one assumption that could change your conclusion."
-    },
-    {
-      "type": "text",
-      "text": "Excel entries beginning with “=” are ready to type when they use numbers or actual cells. Entries with names such as “hurdle” or “stock_returns” are patterns. Replace those names with your own cells or ranges."
-    },
-    {
-      "type": "callout",
-      "label": "Memory Trick",
-      "text": "Predict → rebuild → explain",
-      "steps": [
-        "Slides",
-        "Excel",
-        "Decision"
-      ],
-      "connector": "→"
-    }
-  ],
   "notes": [
     {
       "id": "m01-m02",

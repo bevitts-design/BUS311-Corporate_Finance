@@ -30,7 +30,7 @@ function questionMarkup(question, esc) {
 }
 
 export async function buildStudyPrep({ root, prep, term, esc, siteAssetVersion }) {
-  const { introduction, notes, practice } = JSON.parse(await fs.readFile(path.join(root, prep.source), 'utf8'));
+  const { notes, practice } = JSON.parse(await fs.readFile(path.join(root, prep.source), 'utf8'));
   const questions = practice.flatMap(({ questions }) => questions);
   for (const [i, question] of questions.entries()) {
     if (question.number !== i + 1 || question.choices.length !== 4 || !/^[A-D]$/.test(question.correct) || !question.explanation.trim()) {
@@ -48,8 +48,8 @@ export async function buildStudyPrep({ root, prep, term, esc, siteAssetVersion }
   <title>BUS311 · ${esc(prep.title)} · ${esc(term.label)}</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../assets/index.css?v=${siteAssetVersion}">
-  <link rel="stylesheet" href="prep.css">
-  <script defer src="practice.js"></script>
+  <link rel="stylesheet" href="prep.css?v=20261206-reset">
+  <script defer src="practice.js?v=20261206-reset"></script>
 </head>
 <body class="prep-page">
   <a class="skip-link" href="#exam-prep-content">Skip to Exam prep</a>
@@ -86,11 +86,10 @@ export async function buildStudyPrep({ root, prep, term, esc, siteAssetVersion }
     </section>
     <section class="prep-section" id="study-notes" aria-labelledby="notes-title">
       <div class="prep-section-heading"><h2 id="notes-title">Study notes</h2></div>
-      <details class="prep-panel"><summary>How to use this guide</summary><div class="prep-note-body">${introduction.map((block) => renderBlock(block, esc)).join('\n')}</div></details>
       ${noteSections}
     </section>
     <section class="prep-section" id="practice" aria-labelledby="practice-title">
-      <div class="prep-section-heading"><h2 id="practice-title">Multiple-choice practice</h2><span class="prep-progress" data-practice-progress hidden>0 of ${questions.length} answered</span></div>
+      <div class="prep-section-heading"><h2 id="practice-title">Multiple-choice practice</h2><div class="prep-practice-actions"><span class="prep-progress" data-practice-progress role="status" hidden>0 of ${questions.length} answered</span><button type="button" class="prep-reset" data-practice-reset hidden>Reset practice</button></div></div>
       <p>Choose an answer to see the correct choice and a brief explanation. Open a module or try the mixed cumulative set.</p>
       <noscript><p>Enable JavaScript to check your choices and reveal explanations.</p></noscript>
       <div data-practice>${practiceSections}</div>
