@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { buildStudyPrep } from './build-study-prep.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const requestedTerm = process.argv.includes('--term')
@@ -14,6 +15,7 @@ const tracks = [...courseMap.tracks].sort((a, b) => a.displayOrder - b.displayOr
 const lessons = [...courseMap.lessons].sort((a, b) => a.displayOrder - b.displayOrder);
 const current = lessons.find((lesson) => lesson.id === term.currentLessonId) || lessons[0];
 const siteAssetVersion = '20260811a';
+const studyPrep = courseMap.studyPrep?.termId === term.id ? courseMap.studyPrep : null;
 
 const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -207,18 +209,24 @@ const courseGuideHome = `<section class="course-guide-section" id="course-guide"
   </div>
 </section>`;
 
+const studyPrepTile = studyPrep ? `<article class="study-prep-tile" id="exam-prep" aria-labelledby="study-prep-title">
+    <div><h2 id="study-prep-title">${esc(studyPrep.title)}</h2><p>${esc(studyPrep.summary)}</p></div>
+    <a class="primary-action" href="${esc(studyPrep.path)}">Open Exam prep</a>
+  </article>` : '';
+
 const homeHtml = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="${esc(courseMap.course.tagline)}"><title>${esc(courseMap.course.code)} · ${esc(courseMap.course.title)} · ${esc(term.label)}</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="assets/index.css?v=${siteAssetVersion}"></head>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="assets/index.css?v=${siteAssetVersion + (studyPrep ? "-prep" : "")}"></head>
 <body><a class="skip-link" href="#main-content">Skip to course content</a>
 <header class="site-header">
-  <div class="header-bar"><a class="course-mark" href="./">${esc(courseMap.course.code)}</a><nav aria-label="Course navigation"><a href="#course-units">Course units</a><a href="#course-guide">Course guide</a></nav></div>
+  <div class="header-bar"><a class="course-mark" href="./">${esc(courseMap.course.code)}</a><nav aria-label="Course navigation">${studyPrep ? `<a href="${esc(studyPrep.path)}">${esc(studyPrep.title)}</a>` : ''}<a href="#course-units">Course units</a><a href="#course-guide">Course guide</a></nav></div>
   <div class="hero-grid">
     <div class="hero-copy"><img class="hero-illustration" src="assets/bus311-finance-judgment-hero.jpg" alt="Financial statements and an Excel-style worksheet feed a cash-flow line into a CFO and Board recommendation." width="1200" height="800" decoding="async"><div class="hero-copy-content"><p class="eyebrow">${esc(term.label)} · ${esc(term.meetingPattern)}</p><h1>${esc(courseMap.course.title)}</h1><p class="hero-tagline">${esc(courseMap.course.tagline)}</p><p class="hero-promise">${esc(courseMap.course.studentPromise)}</p><div class="hero-actions"><a class="lessons-jump" href="#course-units">Explore the course units <span aria-hidden="true">↓</span></a></div></div></div>
   </div>
 </header>
 <main id="main-content">
+  ${studyPrepTile}
   ${courseUnitsHome}
   ${courseGuideHome}
 </main>
@@ -251,3 +259,7 @@ for (const [index, lesson] of lessons.entries()) {
 }
 
 console.log(`Built index.html and ${lessons.length} lesson pages for ${term.label}.`);
+
+if (studyPrep) {
+  await buildStudyPrep({ root, prep: studyPrep, term, esc, siteAssetVersion });
+}

@@ -265,3 +265,9 @@ footer a { min-height: 44px; display: inline-flex; align-items: center; }
   .lesson-card, .material-link, .start-grid article { break-inside: avoid; box-shadow: none; }
   .guide-panel > * { display: block !important; }
 }
+
+.study-prep-tile { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 30px; margin-top: 26px; padding: clamp(17px, 3vw, 25px); border: 1px solid #a2beb6; border-radius: var(--radius-md); background: #edf6f2; }
+.study-prep-tile h2 { margin: 0 0 5px; color: var(--navy); font: 400 clamp(1.65rem, 4vw, 2.28rem)/1.07 Georgia, serif; }
+.study-prep-tile p { margin: 0; color: var(--soft); }
+.study-prep-tile .primary-action { background: #255e56; }
+.study-prep-tile .primary-action:hover, .study-prep-tile .primary-action:focus-visible { background: var(--navy); }

@@ -39,6 +39,14 @@
       "text": "Evaluate long-term capital-budgeting decisions."
     }
   ],
+  "studyPrep": {
+    "termId": "fall-2026",
+    "title": "Exam prep",
+    "path": "EXAM-PREP/",
+    "source": "EXAM-PREP/study-content.json",
+    "image": "EXAM-PREP/bus311-sketchnote.png",
+    "summary": "Review the semester sketchnote and study notes, then try 55 practice questions with instant feedback."
+  },
   "assessmentAlignment": {
     "LO1": [
       "Foundations practice",

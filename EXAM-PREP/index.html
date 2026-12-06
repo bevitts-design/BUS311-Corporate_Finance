@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review the semester sketchnote and study notes, then try 55 practice questions with instant feedback.">
+  <title>BUS311 · Exam prep · Fall 2026</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/index.css?v=20260811a">
+  <link rel="stylesheet" href="prep.css">
+  <script defer src="practice.js"></script>
+</head>
+<body class="prep-page">
+  <a class="skip-link" href="#exam-prep-content">Skip to Exam prep</a>
+  <header class="prep-header">
+    <div class="prep-header-inner">
+      <nav aria-label="Breadcrumb"><a href="../">BUS311 course hub</a><span aria-hidden="true"> / </span><span>Exam prep</span></nav>
+      <p class="eyebrow">Fall 2026 · Corporate Finance</p>
+      <h1>Exam prep</h1>
+      <p class="prep-header-summary">Review the semester sketchnote and study notes, then try 55 practice questions with instant feedback.</p>
+      <nav class="prep-jumps" aria-label="Exam prep sections">
+        <a href="#sketchnote">Sketchnote</a>
+        <a href="#study-notes">Study notes</a>
+        <a href="#practice">Practice questions</a>
+      </nav>
+    </div>
+  </header>
+  <main id="exam-prep-content" class="prep-shell">
+    <section class="prep-section" id="sketchnote" aria-labelledby="sketchnote-title">
+      <div class="prep-section-heading"><h2 id="sketchnote-title">The semester at a glance</h2><a href="../EXAM-PREP/bus311-sketchnote.png">Open full-size sketchnote</a></div>
+      <figure class="prep-sketch"><img src="../EXAM-PREP/bus311-sketchnote.png" width="1672" height="941" decoding="async" alt="BUS311 Corporate Finance Fall 2026 sketchnote. An eight-topic summary follows."></figure>
+      <details class="prep-panel prep-transcript">
+        <summary>Sketchnote text summary</summary>
+        <ul>
+          <li><strong>Markets and the CFO</strong> · Invest, finance, and pay out.</li>
+          <li><strong>Statements and ratios</strong> · Assets = liabilities + equity.</li>
+          <li><strong>Time value of money</strong> · Match PV, FV, and RATE to the cash-flow timeline.</li>
+          <li><strong>Bonds and stocks</strong> · Bond price falls as required yield rises. An IPO can issue new shares.</li>
+          <li><strong>Project selection</strong> · Positive NPV indicates expected value creation. IRR and payback add context.</li>
+          <li><strong>Risk and cost of capital</strong> · Beta informs CAPM. The cost of equity feeds WACC.</li>
+          <li><strong>Company valuation</strong> · Discount FCFF at WACC and bridge enterprise value to equity value.</li>
+          <li><strong>Funding choices</strong> · Pecking-order theory prioritizes internal funds, then debt, then equity.</li>
+        </ul>
+      </details>
+    </section>
+    <section class="prep-section" id="study-notes" aria-labelledby="notes-title">
+      <div class="prep-section-heading"><h2 id="notes-title">Study notes</h2></div>
+      <details class="prep-panel"><summary>How to use this guide</summary><div class="prep-note-body"><p>Use this guide to review the 11 Fall 2026 lessons. The module reviews connect classroom ideas to the student workbooks and show how to set up the key formulas. Use the practice questions to test your reasoning.</p>
+<h3>Where to start</h3>
+<p>M09–M11 were reserved for review and assessment in the Fall 2026 course pathway. Use Canvas for instructor directions on final-exam coverage and format.</p>
+<h3>How to study with the files</h3>
+<p><strong>1.</strong> Open the linked slides and predict the direction of the result before looking at the calculation.</p>
+<p><strong>2.</strong> Rebuild one calculation in a copy of the student workbook. Label the units, dates, inputs, and cash-flow signs. Keep full precision in formulas and round the displayed result.</p>
+<p><strong>3.</strong> Explain the result in one sentence. Name the decision, the financial evidence supporting it, and one assumption that could change your conclusion.</p>
+<p>Excel entries beginning with “=” are ready to type when they use numbers or actual cells. Entries with names such as “hurdle” or “stock_returns” are patterns. Replace those names with your own cells or ranges.</p>
+<aside class="prep-tip"><strong>Memory Trick</strong><p>Predict → rebuild → explain</p><p class="prep-flow"><span>Slides</span><b aria-hidden="true">→</b><span>Excel</span><b aria-hidden="true">→</b><span>Decision</span></p></aside></div></details>
+      <details class="prep-panel" id="m01-m02"><summary>M01–M02 · Corporate finance and markets</summary><div class="prep-note-body"><h3>M01 · The CFO’s decisions</h3>
+<p>An investment decision asks which long-term assets or projects to fund. A financing decision asks where to get the money and what claims to issue. A payout decision asks how much cash to retain or return through dividends or buybacks. Working capital management keeps day-to-day operations funded.</p>
+<p>Agency problems arise when managers’ incentives diverge from owners’ interests. Use the commission example from class to explain how the pay structure could change the agent’s behavior. Describe how a board, disclosure, or compensation design could improve oversight.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="../01-INTRO/M01/bus311-intro-m01-l01-slides.html">Course slides</a></li></ul>
+<h3>M02 · Markets, institutions, and ethics</h3>
+<p>Primary issuance sends investor cash to the issuer when it sells new securities. In a typical secondary-market trade, cash goes to the selling investor. Banks, funds, brokers, and exchanges help channel savings, pool risk, support liquidity, or make trading and price discovery possible. Money markets generally handle short-term financing. Capital markets handle longer-term debt and equity.</p>
+<p>In the Apple market-cap exercise, use the Stock Tickers tab and the Excel Stocks data type. Match the issuer, share class, exchange, quote date, and units before reconciling your calculation to a reported value. Document the field and date and flag any discrepancy you cannot explain.</p>
+<p class="prep-formula"><code>Market capitalization = share price × shares outstanding</code></p>
+<p class="prep-formula"><code>Price change (%) = current price ÷ previous close − 1</code></p>
+<p class="prep-formula"><code>Simple enterprise value bridge = market cap + debt − excess cash</code></p>
+<p>Market capitalization measures common equity. Enterprise value measures operating value and may require other claim adjustments when they are material.</p>
+<p><strong>Test yourself</strong> A firm issues 5 million new shares, then an investor resells some the next day. Which transaction sends cash to the firm? If price falls 10% with shares unchanged, market cap also falls 10%.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="../01-INTRO/M02/bus311-intro-m02-l01-slides.html">Course slides</a></li><li><a href="../01-INTRO/M02/bus311-intro-m02-l01-market-cap-activity.xlsx">Apple market-cap workbook</a></li></ul>
+<aside class="prep-tip"><strong>Exam Tip</strong><p>Primary issuance sends cash to the issuer.</p><p class="prep-flow"><span>Investors</span><b aria-hidden="true">→</b><span>Cash paid</span><b aria-hidden="true">→</b><span>Issuer</span></p></aside></div></details>
+<details class="prep-panel" id="m03"><summary>M03 · Financial statements and cash flow</summary><div class="prep-note-body"><p>Use the balance sheet for assets, liabilities, and equity at a date. Use the income statement for performance over a period. Use the cash-flow statement to explain the change in cash through operating, investing, and financing activity.</p>
+<p class="prep-formula"><code>Assets = liabilities + equity</code></p>
+<p class="prep-formula"><code>Common-size income statement = line item ÷ revenue</code></p>
+<p class="prep-formula"><code>Common-size balance sheet = line item ÷ total assets</code></p>
+<p class="prep-formula"><code>Year-over-year growth = current period ÷ prior period − 1</code></p>
+<p>Growth rates with zero or negative base values need context. In the Caterpillar exercise, match annual reporting periods, dates, units, and definitions in FactSet and the 10-K. Use Student CAT Wksht to check historical numbers and growth before interpreting them.</p>
+<h3>From accounting profit to investor cash flow</h3>
+<p class="prep-formula"><code>Operating NWC = operating current assets − operating current liabilities</code></p>
+<p class="prep-formula"><code>Δ operating NWC = ending operating NWC − beginning operating NWC</code></p>
+<p class="prep-formula"><code>NOPAT = EBIT × (1 − tax rate)</code></p>
+<p class="prep-formula"><code>FCFF = NOPAT + D&amp;A − CapEx − Δ operating NWC</code></p>
+<p class="prep-formula"><code>FCFE = net income + D&amp;A − CapEx − Δ operating NWC + net borrowing</code></p>
+<p>D&amp;A is depreciation and amortization. CapEx is capital expenditure. Net borrowing equals debt issued less principal repaid. A rise in inventory ties up cash and generally reduces FCFF, all else equal. Discount FCFF at WACC and FCFE at the cost of equity. The chapter’s cash flow from assets can use actual taxes in its operating cash flow calculation. The FCFF valuation formula uses taxes on EBIT, so keep the tax conventions visible when comparing the two.</p>
+<h3>Workbook route</h3>
+<p>In the Coastal Outfitters workbook, start with Inputs and Cash Flow. Use Decision Memo to distinguish positive FCFE from cash available for an additional payout after protecting the minimum reserve. Predict the inventory effect, change Inputs!C17, explain the result, and restore the original input. Statement Extension is optional.</p>
+<p><strong>Test yourself</strong> Can net income rise while cash available for distribution falls? Identify a working-capital or investment change that could cause this.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="../01-INTRO/M03/bus311-intro-m03-l01-slides.html">Course slides</a></li><li><a href="../01-INTRO/M03/bus311-intro-m03-l01-starter.xlsx">Coastal cash-flow workbook</a></li><li><a href="../01-INTRO/M03/bus311-intro-m03-l01-factset-cat-activity.xlsx">Caterpillar FactSet activity</a></li></ul>
+<aside class="prep-tip"><strong>Memory Trick</strong><p>FCFF uses WACC. FCFE uses the cost of equity.</p><p class="prep-flow"><span>EBIT</span><b aria-hidden="true">→</b><span>NOPAT</span><b aria-hidden="true">→</b><span>FCFF</span></p></aside></div></details>
+<details class="prep-panel" id="m04"><summary>M04 · Ratio analysis and performance</summary><div class="prep-note-body"><p>Start in Class Practice, then use Company Data and Student Calculations to compare TechStyle Retail and Urban Goods. Explain what drove the result before recommending a next step.</p>
+<h3>Eight core ratios in Student Calculations</h3>
+<p class="prep-formula"><code>Current ratio = current assets ÷ current liabilities</code></p>
+<p class="prep-formula"><code>Gross margin = gross profit ÷ revenue</code></p>
+<p class="prep-formula"><code>Net profit margin = net income ÷ revenue</code></p>
+<p class="prep-formula"><code>ROE = net income ÷ average total equity</code></p>
+<p class="prep-formula"><code>Debt ratio = short- and long-term interest-bearing debt ÷ ending total assets</code></p>
+<p class="prep-formula"><code>Average equity multiplier = average total assets ÷ average total equity</code></p>
+<p class="prep-formula"><code>Asset turnover = revenue ÷ average total assets</code></p>
+<p class="prep-formula"><code>Interest coverage = EBIT ÷ interest expense</code></p>
+<p>Match the annual periods for EBIT and interest. Current ratio and coverage are multiples. Margins and ROE are percentages. Use beginning and ending balances for the averages specified in the workbook. The optional quick ratio uses (current assets − inventory) ÷ current liabilities in this workbook.</p>
+<h3>DuPont separates three reasons for ROE</h3>
+<p class="prep-formula"><code>DuPont ROE = net margin × asset turnover × equity multiplier</code></p>
+<p>Work through DuPont &amp; Driver and compare its result with direct ROE. Use Ratio Dashboard and Checks &amp; Recommendation to audit your conclusion. If DuPont does not tie out before rounding, check that the same average assets and average equity flow through both calculations.</p>
+<p><strong>Worked check</strong> A 5% margin, 2.0× asset turnover, and 2.0× equity multiplier produce 20% ROE. If the multiplier rises to 3.0× with the other inputs unchanged, ROE rises to 30% because of leverage.</p>
+<p><strong>Test yourself</strong> Two firms report 20% ROE, but one has much higher leverage. What other evidence would you check before making the same recommendation for both?</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="../01-INTRO/M04/bus311-intro-m04-l01-slides.html">Course slides</a></li><li><a href="../01-INTRO/M04/bus311-intro-m04-l01-starter.xlsx">Retailer ratio workbook</a></li></ul>
+<aside class="prep-tip"><strong>Exam Tip</strong><p>Use consistent average balances in DuPont.</p><p class="prep-flow"><span>Net margin</span><b aria-hidden="true">×</b><span>Asset turnover</span><b aria-hidden="true">×</b><span>Equity multiplier</span></p></aside></div></details>
+<details class="prep-panel" id="m05"><summary>M05 · Time value of money</summary><div class="prep-note-body"><p>Draw the timeline first. Mark today as period 0, show cash paid and received with opposite signs, then match the rate to the payment or compounding interval. Compare options at the same date.</p>
+<h3>Choose the Excel function by what you need</h3>
+<p class="prep-formula"><code>=FV(rate,nper,pmt,pv,type)   Future value</code></p>
+<p class="prep-formula"><code>=PV(rate,nper,pmt,fv,type)   Present value</code></p>
+<p class="prep-formula"><code>=PMT(rate,nper,pv,fv,type)   Level periodic payment</code></p>
+<p class="prep-formula"><code>=RATE(nper,pmt,pv,fv,type)   Implied rate per period</code></p>
+<p class="prep-formula"><code>=NPER(rate,pmt,pv,fv,type)   Number of periods</code></p>
+<p>Use pmt = 0 for a single lump sum. For recurring payments, use type = 0 for end-of-period payments and type = 1 for beginning-of-period payments. If a loan has payments plus a final balloon, put each at the correct point on the timeline.</p>
+<h3>Rate conversions and perpetuities</h3>
+<p class="prep-formula"><code>Periodic rate = nominal APR ÷ periods per year</code></p>
+<p class="prep-formula"><code>Effective annual rate = (1 + periodic rate) ^ periods per year − 1</code></p>
+<p class="prep-formula"><code>Real rate = (1 + nominal rate) ÷ (1 + inflation) − 1</code></p>
+<p class="prep-formula"><code>Level perpetuity PV = first periodic payment ÷ periodic required return</code></p>
+<p><strong>Worked check</strong> The Canva deck’s $500 annual perpetuity at 8% is worth $6,250 today when the first payment is a year away.</p>
+<p>In the TVM starter, use 1 Timeline-Diagnose, 2 Build-Compare, and 3 Sensitivity to compare the equipment alternatives. Use 5 Rate-Applications for RATE and NPER, and 6 Preferred-Stock for the perpetuity. The lecture models workbook also has a TVM tab.</p>
+<p><strong>Test yourself</strong> At a positive discount rate, which has a higher present value for the same positive payments, an ordinary annuity or an annuity due? Explain the timing.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/aepd6ok1vak3p7d">Canva deck</a></li><li><a href="../02-VALUATION/M05/bus311-valuation-m05-l01-starter.xlsx">TVM starter</a></li><li><a href="../assets/lesson-media/excel/bus311-lecture-models.xlsx">Worked lecture models</a></li></ul>
+<aside class="prep-tip"><strong>Common Mistake</strong><p>Match the rate to the payment interval.</p></aside></div></details>
+<details class="prep-panel" id="m06"><summary>M06 · Bond valuation and yield</summary><div class="prep-note-body"><p>Coupon rate determines the promised coupon. Market yield determines the discount rate and price. At issuance or on a coupon date in the class model, price is the present value of the coupon stream plus the present value of principal at maturity.</p>
+<p class="prep-formula"><code>Periodic coupon = face value × annual coupon rate ÷ payments per year</code></p>
+<p class="prep-formula"><code>Period count = years to maturity × payments per year</code></p>
+<p class="prep-formula"><code>Price = −PV(periodic_yield,nper,coupon,face)</code></p>
+<p class="prep-formula"><code>Nominal annual YTM = RATE(nper,coupon,−price,face) × payments_per_year</code></p>
+<p class="prep-formula"><code>Current yield = annual coupon dollars ÷ current price</code></p>
+<p>At the same payment frequency, yield above the coupon rate means a discount price. Yield below the coupon rate means a premium price. Current yield only measures coupon income relative to price. YTM also reflects convergence toward face value if promised payments are made.</p>
+<h3>Rebuild the Canva examples</h3>
+<p>Use Example 1 - At Par, Example 2 - Premium, and Example 3 - Discount in the bond starter. The three-year bond has $1,000 face value and a 5% annual coupon. Keep its payments fixed and change market yield from 5% to 3% or 7%. In Example 3 - Discount, B19 can use =-PV(B8/B10,B9*B10,B6*B7/B10,B6). Check it against the discounted-cash-flow schedule.</p>
+<p><strong>Worked check</strong> The price is $1,000.00 at 5%, $1,056.57 at 3%, and $947.51 at 7%.</p>
+<h3>Explain the risk to the right audience</h3>
+<p>Longer maturity and a lower coupon generally increase price sensitivity, holding other conditions comparable. A downgrade can widen the credit spread and lower price even if benchmark rates stay fixed. The Meridian case asks what new borrowing does to the issuer’s leverage, interest coverage, and room to finance future needs.</p>
+<p><strong>Test yourself</strong> Treasury yield is unchanged and the credit spread widens. What happens to required yield and the price of an outstanding fixed-rate bond?</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/8gjk5qgp756bz9x">Canva deck</a></li><li><a href="../02-VALUATION/M06/bus311-valuation-m06-l01-starter.xlsx">Bond starter</a></li><li><a href="../02-VALUATION/M06/bus311-valuation-m06-l01-bond-practice.xlsx">Yield and downgrade practice</a></li><li><a href="../02-VALUATION/M06/bus311-valuation-m06-l01-meridian-bond-case.xlsx">Meridian case</a></li></ul>
+<aside class="prep-tip"><strong>Exam Tip</strong><p>When yield rises, a fixed-rate bond’s price falls.</p></aside></div></details>
+<details class="prep-panel" id="m07"><summary>M07 · Equity valuation and the Apex IPO</summary><div class="prep-note-body"><p>Common shares are a residual ownership claim. Value dividends or other cash flows to common equity at the cost of equity. Use FCFF and WACC when valuing the operations that support all investor claims.</p>
+<h3>Match the method to the evidence</h3>
+<p class="prep-formula"><code>One-period stock value = (next dividend + expected sale price) ÷ (1 + rₑ)</code></p>
+<p class="prep-formula"><code>Gordon growth value = D₁ ÷ (rₑ − g), with rₑ &gt; g</code></p>
+<p class="prep-formula"><code>If given the latest dividend D₀, next dividend D₁ = D₀ × (1 + g)</code></p>
+<p class="prep-formula"><code>Comparable implied share price = peer P/E × company EPS</code></p>
+<p class="prep-formula"><code>EPS = earnings available to common ÷ weighted-average common shares</code></p>
+<p>In a multistage dividend model, discount the explicit dividends and the terminal share value. The terminal value uses the first dividend after the explicit forecast. A P/E comparison needs compatible EPS periods and sensible peers. A negative or zero EPS does not support an ordinary positive P/E valuation.</p>
+<p><strong>Worked check</strong> The Canva Gordon example uses D₁ = $2.00, rₑ = 10%, and g = 4%. The implied price is $33.33. If growth falls to 3% with D₁ fixed, price falls to $28.57.</p>
+<h3>Trace the IPO through the revised Apex workbook</h3>
+<p>Start in Tab 1 – Assumptions, then compare valuation methods in Tab 2 – Valuation. Use Tab 2a – Earnings and Tab 3 – Scenario Analysis to connect debt repayment, interest, and share count. Compare the resulting ratios in Tab 4 – Ratio Analysis. Apex uses simplified ending-balance ROA and ROE. M04 uses averages for its performance analysis.</p>
+<p class="prep-formula"><code>Gross primary proceeds = offer price × new shares</code></p>
+<p class="prep-formula"><code>Net issuer proceeds = gross primary proceeds − issuance fees</code></p>
+<p class="prep-formula"><code>Existing holders’ post-issue stake = their shares ÷ post-issue shares</code></p>
+<p>The Apex scenario uses its stated diluted shares. Total earnings can rise as interest falls while EPS falls if the denominator grows faster. Keep dollars and shares on compatible scales and reconcile sources with uses.</p>
+<p><strong>Test yourself</strong> If Apex uses net proceeds to repay debt, what happens to interest expense? What else do you need to know to predict the change in EPS?</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/l0cxkg6qcx8ci0x">Canva deck</a></li><li><a href="../02-VALUATION/M07/Apex-IPO-student-activity.xlsx">Revised Apex workbook</a></li><li><a href="../02-VALUATION/M07/bus311-valuation-m07-l01-apex-guide.docx">Apex assignment guide</a></li></ul>
+<aside class="prep-tip"><strong>Common Mistake</strong><p>When given D₀, compute D₁ before using Gordon growth.</p><p class="prep-flow"><span>Gross proceeds</span><b aria-hidden="true">→</b><span>Less fees</span><b aria-hidden="true">→</b><span>Net proceeds</span></p></aside></div></details>
+<details class="prep-panel" id="m08"><summary>M08 · Capital budgeting and project selection</summary><div class="prep-note-body"><p>Build incremental after-tax cash flows. Include opportunity costs, changes in operating working capital, cannibalized sales where material, and terminal effects such as after-tax salvage and working-capital recovery. Exclude sunk costs and charges that do not change. When discounting project FCFF at WACC, keep interest and borrowing out of operating project cash flows.</p>
+<h3>Excel and the decision rules</h3>
+<p class="prep-formula"><code>=NPV(hurdle,C7:E7)+B7   In NPV w Salvage Value, enter signed Year 0 in B7.</code></p>
+<p class="prep-formula"><code>=IRR(B2:B5)   In IRR- Slide 13, the range includes the Year 0 outlay.</code></p>
+<p class="prep-formula"><code>Profitability index = PV of future net cash flows ÷ absolute initial outlay</code></p>
+<p class="prep-formula"><code>Payback = full years before recovery + unrecovered cost ÷ next year’s cash flow</code></p>
+<p>NPV estimates dollars created at the required return. Accept a feasible independent project with positive NPV when the assumptions are sound. For mutually exclusive alternatives, use the highest positive NPV among feasible alternatives after accounting for different risks or useful lives. IRR is the rate that makes NPV zero. Multiple cash-flow sign changes can create multiple IRRs or no usable IRR. Ordinary payback ignores discounting and the cash flows after recovery. Its fractional-year shortcut assumes cash arrives evenly during the recovery year. Under a budget cap, compare feasible bundles using total NPV, especially when projects are indivisible.</p>
+<h3>Rework an office-building example</h3>
+<p>Use Office NPV, NPV w Salvage Value, IRR- Slide 13, and Profitabiliy Index (spelling in the workbook). The salvage example places sale proceeds in the final period together with the operating cash flow. The Canva lesson also covers comparing repeatable cost-only alternatives with different useful lives.</p>
+<p class="prep-formula"><code>Equivalent annual cost = PMT(rate,life,−PV_of_costs)</code></p>
+<p>Use a positive PV of costs for that formula. Compare the lower annual cost when alternatives provide equivalent service and can be repeated on comparable terms.</p>
+<p><strong>Test yourself</strong> Two projects have the same payback but different cash flows after recovery. Which metric captures that difference at today’s date?</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/chxitq45uh6ley3">Canva deck</a></li><li><a href="../02-VALUATION/M08/bus311-valuation-m08-l01-npv-practice.xlsx">Chapter 8 in-class workbook</a></li></ul>
+<aside class="prep-tip"><strong>Common Mistake</strong><p>Keep Year 0 outside Excel’s NPV function.</p></aside></div></details>
+<details class="prep-panel" id="m12"><summary>M12 · Risk, return, and CAPM</summary><div class="prep-note-body"><p>Diversification can reduce company-specific risk. Systematic risk remains because assets can move with the market. Standard deviation measures total dispersion. Beta measures how much the stock’s return tends to move when the market return changes. High total volatility alone does not establish a high beta.</p>
+<h3>Estimate beta from paired returns</h3>
+<p class="prep-formula"><code>Simple periodic price return = current price ÷ prior price − 1</code></p>
+<p class="prep-formula"><code>=SLOPE(stock_returns,market_returns)   Stock is y and market is x.</code></p>
+<p class="prep-formula"><code>=CORREL(stock_returns,market_returns)</code></p>
+<p class="prep-formula"><code>Beta cross-check = correlation × stock STDEV.S ÷ market STDEV.S</code></p>
+<p class="prep-formula"><code>Portfolio beta = SUMPRODUCT(portfolio_weights,individual_betas)</code></p>
+<p>On Return Data, match the stock and SPY by date and return frequency. The workbook puts market returns in column B and stock returns in column C. Use the same valid months in both ranges on Beta Analysis and omit unmatched observations. The workbook annualizes arithmetic monthly mean by ×12 and monthly standard deviation by ×√12.</p>
+<h3>Turn beta into a required return</h3>
+<p class="prep-formula"><code>Market risk premium = E[Rₘ] − Rf</code></p>
+<p class="prep-formula"><code>CAPM required return = Rf + β × market risk premium</code></p>
+<p>In the CAPM worksheet, C7 is the risk-free rate. Row 8 is labeled “Market Risk” and the corresponding notes and seeded values are inconsistent. If C8 holds expected market return, enter =C8-C7 in C9 and =C7+C10*C9 in B13. If the problem gives a market risk premium directly, use that premium in C9. Confirm that Capital Budgeting!B12 shows the CAPM result before evaluating the project.</p>
+<p><strong>Worked check</strong> With Rf = 5%, E[Rₘ] = 12%, and beta = 1.2, the market premium is 7% and required return is 13.4%.</p>
+<p><strong>Test yourself</strong> A high-beta firm considers a low-risk project outside its core business. Explain why the firm’s beta could make the hurdle too high.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/506xh700cbh5cvo">Canva deck</a></li><li><a href="../03-FIRM-DECISIONS/M12/bus311-decisions-m12-l01-starter.xlsx">Beta and CAPM workbook</a></li></ul>
+<aside class="prep-tip"><strong>Common Mistake</strong><p>SLOPE uses stock returns as y and market returns as x.</p></aside></div></details>
+<details class="prep-panel" id="m13"><summary>M13 · Cost of capital and WACC</summary><div class="prep-note-body"><p>WACC is the blended required return of the investors who fund the firm. Use current opportunity costs and market-value or target weights. Match the rate to the risk of the operating cash flows being discounted.</p>
+<h3>Build the rate in three steps</h3>
+<p class="prep-formula"><code>Cost of common equity = Rf + β × market risk premium</code></p>
+<p class="prep-formula"><code>Dividend-model equity check = D₁ ÷ P₀ + g</code></p>
+<p class="prep-formula"><code>Preferred cost = annual preferred dividend ÷ current preferred price</code></p>
+<p class="prep-formula"><code>After-tax debt cost = current pretax debt yield × (1 − marginal tax rate)</code></p>
+<p class="prep-formula"><code>Component weight = component market value ÷ total market value</code></p>
+<p class="prep-formula"><code>WACC = equity weight × equity cost + preferred weight × preferred cost</code></p>
+<p class="prep-formula"><code>+ debt weight × after-tax debt cost</code></p>
+<p>Use today’s marginal borrowing cost or relevant YTM instead of the historical coupon rate. In the typical class setup, only debt receives the interest tax adjustment. Use the dividend model as a cross-check when dividends and their growth support it. Excel’s =SUMPRODUCT(weights,component_costs) works when the debt cost in the cost range is already after tax.</p>
+<p><strong>Worked check</strong> With 60% equity at 12%, 10% preferred at 8%, and 30% debt at 6% before a 25% tax rate, WACC is 9.35%.</p>
+<h3>Link the rate to a decision</h3>
+<p>Start in ADK Component Costs and ADK WACC. ADK Project Decision links the rate to B9. Build Year 0 through Year 5 in B15:B20, use =NPV(B9,B16:B20)+B15 for NPV, and =IRR(B15:B20) for IRR. The extra practice workbook separates component-cost and WACC exercises. The Canva deck also connects this rate to horizon value and enterprise valuation, which the M14 worksheets let you build.</p>
+<p><strong>Test yourself</strong> A core-business project and a much riskier project both show a 9% IRR. Company WACC is 8%. Explain what you still need before accepting the riskier one.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/7kqtmdccz7u71jm">Canva deck</a></li><li><a href="../03-FIRM-DECISIONS/M13/bus311-decisions-m13-l01-starter.xlsx">WACC and ADK activity</a></li><li><a href="../03-FIRM-DECISIONS/M13/bus311-decisions-m13-l01-wacc-practice.xlsx">WACC practice</a></li></ul>
+<aside class="prep-tip"><strong>Exam Tip</strong><p>Use the after-tax cost for debt in WACC.</p><p class="prep-flow"><span>Component costs</span><b aria-hidden="true">→</b><span>Market weights</span><b aria-hidden="true">→</b><span>WACC</span></p></aside></div></details>
+<details class="prep-panel" id="m14"><summary>M14 · Corporate financing and equity accounts</summary><div class="prep-note-body"><p>Pecking-order theory describes a tendency to prefer internal funds, then debt, then new equity when information asymmetry matters. Debt can provide an interest tax shield and preserve voting ownership. It also adds contractual payments, covenants, and refinancing or distress risk. New equity can preserve borrowing capacity but may dilute existing owners’ claims and voting power.</p>
+<h3>Read the equity section</h3>
+<p class="prep-formula"><code>Shares outstanding = issued shares − treasury shares</code></p>
+<p class="prep-formula"><code>Authorized but unissued shares = authorized shares − issued shares</code></p>
+<p class="prep-formula"><code>Common stock at par = issued shares × par value</code></p>
+<p class="prep-formula"><code>APIC from an issue = shares issued × (issue price − par value)</code></p>
+<p class="prep-formula"><code>Common equity = par account + APIC + retained earnings − treasury stock cost</code></p>
+<p class="prep-formula"><code>Book value per share = common equity ÷ outstanding common shares</code></p>
+<p>If the treasury-stock input is already negative, add it in the total. The ABC Industrial workbook uses that signed convention. Compare Part 1 - Base Analysis, Part 2 - New Issuance, and Part 3 - Buyback in Part 4 - Summary. A cost-method buyback held in treasury reduces cash, outstanding shares, and total equity. The issued share count stays the same in this setup. A buyback can raise or lower book value per share depending on repurchase price relative to pre-buyback book value per share.</p>
+<h3>Control and claim priority</h3>
+<p>Debt generally ranks ahead of preferred stock, which ranks ahead of common equity. A call option helps the issuer, so investors generally demand compensation. A conversion option can benefit the investor. Cumulative voting allows shareholders to concentrate votes across board seats. Dual-class shares can separate economic ownership from voting control.</p>
+<p>Use Cashflow by Project in the corporate-decision workbook after setting WACC on Inputs. Compare NPV, IRR, PI, and payback before making your project and financing recommendation.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/02gyubt5zahdrh4">Canva deck</a></li><li><a href="../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-equity-accounts-activity.xlsx">Equity-accounts workbook</a></li><li><a href="../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-corporate-decision-activity.xlsx">Corporate project decision</a></li></ul>
+<aside class="prep-tip"><strong>Memory Trick</strong><p>Outstanding shares = issued shares − treasury shares.</p><p class="prep-flow"><span>Internal funds</span><b aria-hidden="true">→</b><span>Debt</span><b aria-hidden="true">→</b><span>New equity</span></p></aside></div></details>
+<details class="prep-panel" id="m14-dcf"><summary>M14 · Company valuation in Excel</summary><div class="prep-note-body"><p>The M13 Canva deck introduces company DCF. The M14 DCF worksheet and company valuation exercise let you implement it. Start with operating cash flow available to all capital providers. Then move from enterprise value to common equity value.</p>
+<h3>Build the five-year DCF</h3>
+<p class="prep-formula"><code>EBIT = EBITDA − D&amp;A</code></p>
+<p class="prep-formula"><code>NOPAT = EBIT × (1 − operating tax rate)</code></p>
+<p class="prep-formula"><code>FCFF = NOPAT + D&amp;A − CapEx − increase in operating NWC</code></p>
+<p class="prep-formula"><code>PV of forecast cash flow = FCFF in year t ÷ (1 + WACC)^t</code></p>
+<p class="prep-formula"><code>Year 6 FCFF = Year 5 FCFF × (1 + g)</code></p>
+<p class="prep-formula"><code>Horizon value at end of Year 5 = Year 6 FCFF ÷ (WACC − g)</code></p>
+<p class="prep-formula"><code>Enterprise value = PV of Year 1–5 FCFF + horizon value ÷ (1 + WACC)^5</code></p>
+<p class="prep-formula"><code>Common equity value = enterprise value + excess cash − debt</code></p>
+<p class="prep-formula"><code>Intrinsic value per share = common equity value ÷ shares outstanding</code></p>
+<p>The equity bridge above matches the worksheet assumptions. In a broader valuation, adjust for other nonoperating assets and senior claims as needed. Use g below WACC, match dollar and share scales, and test WACC and g together. If you put horizon value into the Year 5 flow before using NPV, it is already included in the resulting present value.</p>
+<h3>Workbook route</h3>
+<p>In DCF Activity, B7 holds WACC, B8 holds long-run growth, and B14:F14 shows Years 1–5. Build the operating forecast, then use rows 30–38 for the horizon value, enterprise value, equity bridge, and value per share. To practice the longer workflow, open Exercise - Student in the company valuation exercise and build WACC and operating forecasts from the provided assumptions.</p>
+<p><strong>Test yourself</strong> Why does the horizon calculation use Year 6 FCFF while the discount factor uses five years? Explain the point on the timeline at which the perpetuity is valued.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="https://canva.link/7kqtmdccz7u71jm">WACC and DCF Canva deck</a></li></ul>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-dcf-activity.xlsx">Five-year DCF worksheet</a></li><li><a href="../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-company-valuation-activity.xlsx">Company valuation exercise</a></li></ul>
+<aside class="prep-tip"><strong>Exam Tip</strong><p>Year 6 FCFF gives a horizon value at the end of Year 5.</p></aside></div></details>
+<details class="prep-panel" id="written-practice"><summary>Cumulative practice</summary><div class="prep-note-body"><p>Show the setup, calculate, and write one sentence interpreting each result. These questions use new practice inputs. Answer checks are on the next page.</p>
+<p><strong>M01–M02.</strong> A company issues 4 million new shares at $15. One week later investors trade 1 million existing shares at $18. Calculate the company’s gross proceeds from each transaction. At $18 and 24 million shares outstanding, what is market capitalization?</p>
+<p><strong>M03.</strong> EBIT is $80 million, tax is 25%, D&amp;A is $10 million, CapEx is $22 million, and operating NWC increases by $6 million. Calculate FCFF. What happens if the NWC increase doubles?</p>
+<p><strong>M04.</strong> A retailer has sales of $200 million, net income of $12 million, average assets of $100 million, and average equity of $50 million. Calculate the three DuPont factors and reconcile them to direct ROE.</p>
+<p><strong>M05–M06.</strong> Convert an 8% nominal APR compounded quarterly to an effective annual rate. Then price a two-year $1,000 bond with a 4% annual coupon and a 6% annual YTM. State whether it trades at a premium or discount.</p>
+<p><strong>M07.</strong> A stock paid $2.00 in dividends just now. Dividend growth is 4% and required return is 10%. Calculate today’s Gordon growth value. How would treating $2.00 as next year’s dividend change the answer?</p>
+<p><strong>M08.</strong> A project costs $100,000 today and returns $60,000 at each of the next two year-ends. The hurdle is 10%. Calculate NPV and PI and recommend accepting or rejecting the project.</p>
+<p><strong>M12–M13.</strong> Rf is 4%, expected market return is 10%, and beta is 1.2. Calculate the cost of equity. If equity is 70% and debt is 30%, with 6% pretax debt cost and a 25% tax rate, calculate WACC.</p>
+<p><strong>M14.</strong> A firm has 1 million issued shares and 100,000 treasury shares. It buys back 50,000 more shares at $20. What are the new shares outstanding, cash change, and common equity change under the cost method?</p>
+<p><strong>M14 DCF.</strong> Year 5 FCFF is $30 million, WACC is 9%, and perpetual growth is 3%. The PV of forecast FCFF is $110 million. With $20 million of excess cash, $65 million of debt, and 25 million shares, find horizon value, enterprise value, and implied price.</p>
+<aside class="prep-tip"><strong>Exam Tip</strong><p>Set up the formula, calculate, then interpret.</p><p class="prep-flow"><span>Set up</span><b aria-hidden="true">→</b><span>Calculate</span><b aria-hidden="true">→</b><span>Interpret</span></p></aside></div></details>
+<details class="prep-panel" id="written-review"><summary>Answer checks and capstone connections</summary><div class="prep-note-body"><p><strong>M01–M02.</strong> Gross issuer proceeds are $60 million at issuance. The secondary trade brings the issuer $0. Market capitalization is $432 million.</p>
+<p><strong>M03.</strong> FCFF is $42 million (60 + 10 − 22 − 6). Doubling the working-capital investment reduces FCFF to $36 million.</p>
+<p><strong>M04.</strong> Net margin is 6%, asset turnover is 2.0×, and the equity multiplier is 2.0×. DuPont ROE is 24%, which equals 12 ÷ 50.</p>
+<p><strong>M05–M06.</strong> EAR is (1.02)^4 − 1 = 8.24%. The bond price is =-PV(6%,2,40,1000), or $963.33. The bond trades at a discount because YTM exceeds its coupon rate.</p>
+<p><strong>M07.</strong> Next dividend is $2.08 and value is $34.67. Using $2.00 as D₁ gives $33.33, understating the value for this timing.</p>
+<p><strong>M08.</strong> =NPV(10%,60000,60000)-100000 gives $4,132.23. PI is 1.0413. Accept based on positive NPV if the required return and forecasts are defensible.</p>
+<p><strong>M12–M13.</strong> Cost of equity is 11.20%. After-tax debt costs 4.50%. WACC is 0.70 × 11.20% + 0.30 × 4.50% = 9.19%.</p>
+<p><strong>M14.</strong> Outstanding shares fall to 850,000. Cash and total common equity each fall by $1 million.</p>
+<p><strong>M14 DCF.</strong> Year 6 FCFF is $30.9 million. Horizon value is $515.00 million at Year 5. Its PV is $334.71 million. Enterprise value is $444.71 million, common equity value is $399.71 million, and value is about $15.99 per share.</p>
+<h3>Bring the methods back to your company</h3>
+<p>Follow the Dollar connects the payer, revenue history, and proposed opportunity. Compare, Evaluate, and Recommend uses matched annual peer ratios and a brief P/E check. Multiply the median peer P/E by the company’s diluted EPS to estimate the implied price. Use comparable trailing periods and usable peer multiples. The P/E check gives company valuation context. The capstone uses the peer evidence, P/E check, and independently checked challenge to support the recommendation.</p>
+<ul class="prep-materials" aria-label="Class materials"><li><a href="../CAPSTONE/">Company Capstone, including student instructions and workbooks</a></li></ul>
+<aside class="prep-tip"><strong>Memory Trick</strong><p>Connect the peer evidence and P/E check to the recommendation.</p><p class="prep-flow"><span>Revenue</span><b aria-hidden="true">→</b><span>Peer evidence</span><b aria-hidden="true">→</b><span>Recommendation</span></p></aside></div></details>
+    </section>
+    <section class="prep-section" id="practice" aria-labelledby="practice-title">
+      <div class="prep-section-heading"><h2 id="practice-title">Multiple-choice practice</h2><span class="prep-progress" data-practice-progress hidden>0 of 55 answered</span></div>
+      <p>Choose an answer to see the correct choice and a brief explanation. Open a module or try the mixed cumulative set.</p>
+      <noscript><p>Enable JavaScript to check your choices and reveal explanations.</p></noscript>
+      <div data-practice><details class="prep-panel prep-topic" open><summary><span>M01 Corporate finance decisions</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-1">
+  <h3 id="question-1"><span class="prep-number">1.</span> A manufacturer decides whether to build a new distribution center. Which type of decision is this?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-1"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Payout</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Investment</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Financing</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Dividend declaration</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. Investment</strong></p><p>Choosing a long-lived operating asset is an investment decision. How the center is funded is a separate financing decision.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-2">
+  <h3 id="question-2"><span class="prep-number">2.</span> Which comparison best supports a value-focused decision between two projects?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-2"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>First-year earnings only</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The larger sales forecast regardless of cost</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Expected cash flows, timing and risk</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The manager’s preferred project</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. Expected cash flows, timing and risk</strong></p><p>Value reflects how much cash a project is expected to produce, when it arrives and the uncertainty surrounding it.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-3">
+  <h3 id="question-3"><span class="prep-number">3.</span> A firm owns land that could be sold but instead uses it for a new plant. What is the relevant opportunity cost?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-3"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The cash from the sale the firm gives up</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Zero because the land is already owned</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Only the original purchase price</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The plant’s future sales</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. The cash from the sale the firm gives up</strong></p><p>Using the land sacrifices its available sale value. Ownership does not make that alternative use free.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-4">
+  <h3 id="question-4"><span class="prep-number">4.</span> Which arrangement most directly helps reduce an agency conflict?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-4"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Rewarding managers only for company size</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Removing all board oversight</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Ignoring shareholder returns</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Linking incentives to sustainable value creation</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. Linking incentives to sustainable value creation</strong></p><p>Incentives tied to long-term value can better align managers with owners, though oversight is still needed.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M02 Financial institutions markets and ethics</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-5">
+  <h3 id="question-5"><span class="prep-number">5.</span> A company issues new shares to raise cash for expansion. Where does this transaction occur?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-5"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The secondary market only</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The primary market</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>The used-equipment market</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The labor market</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. The primary market</strong></p><p>A primary-market transaction sells newly issued securities and provides funds to the issuer.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-6">
+  <h3 id="question-6"><span class="prep-number">6.</span> An investor buys existing shares from another investor on an exchange. Who normally receives the purchase proceeds?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-6"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The company that originally issued the shares</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The company’s customers</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>The selling investor</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The company’s bank</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. The selling investor</strong></p><p>In a secondary-market trade, the selling investor receives the proceeds. The issuer does not raise new capital from that trade.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-7">
+  <h3 id="question-7"><span class="prep-number">7.</span> Two firms have the same market capitalization but different debt and cash balances. What follows?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-7"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Their enterprise values must be identical</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Their enterprise values may differ</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Their book values must equal market values</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Neither firm has financing risk</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. Their enterprise values may differ</strong></p><p>Enterprise value reflects more than equity market value, including debt and relevant cash adjustments.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-8">
+  <h3 id="question-8"><span class="prep-number">8.</span> An analyst compares one firm’s annual revenue with another firm’s quarterly revenue without noting the difference. What is the main problem?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-8"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Revenue can never be compared</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Quarterly revenue is always more accurate</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Both figures must be cash receipts</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The measurement periods are inconsistent</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. The measurement periods are inconsistent</strong></p><p>A meaningful comparison requires consistent time periods, definitions, currency and units. Otherwise the apparent difference may be misleading.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M03 Financial statements and cash flow</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-9">
+  <h3 id="question-9"><span class="prep-number">9.</span> Which statement shows a firm’s cash, inventory and debt at a particular date?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-9"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Income statement</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Statement of cash flows</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Balance sheet</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Sales forecast</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. Balance sheet</strong></p><p>The balance sheet reports assets, liabilities and equity at a point in time.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-10">
+  <h3 id="question-10"><span class="prep-number">10.</span> A company records a sale on credit but has not collected payment. Which statement is most accurate?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-10"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Revenue and cash receipts must occur together</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Revenue may rise before cash is received</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Cash must rise immediately</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The sale can never affect net income</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. Revenue may rise before cash is received</strong></p><p>Accrual revenue recognition can precede collection. The firm records a receivable rather than an immediate cash receipt.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-11">
+  <h3 id="question-11"><span class="prep-number">11.</span> Why is depreciation added back to net income in an indirect operating cash-flow reconciliation?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-11"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It generated a new cash receipt</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It is always an investing inflow</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It increases sales</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>It reduced income without a current-period cash payment for that expense</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. It reduced income without a current-period cash payment for that expense</strong></p><p>Depreciation reduces net income without using cash in the current period. Adding it back reverses the noncash expense in the operating cash-flow reconciliation.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-12">
+  <h3 id="question-12"><span class="prep-number">12.</span> Where should an analyst look for detail about significant accounting policies and debt obligations?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-12"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The financial-statement footnotes</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Only the stock-price chart</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Only the company logo</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Only the market-capitalization figure</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. The financial-statement footnotes</strong></p><p>Footnotes provide context and detail needed to interpret reported numbers, including accounting policies and debt terms.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M04 Financial ratio analysis</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-13">
+  <h3 id="question-13"><span class="prep-number">13.</span> A company has current assets of $180 and current liabilities of $90. What is its current ratio?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-13"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>0.5 times</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>1.0 times</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>2.0 times</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>3.0 times</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. 2.0 times</strong></p><p>Current ratio = current assets ÷ current liabilities = 180 ÷ 90 = 2.0 times.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-14">
+  <h3 id="question-14"><span class="prep-number">14.</span> ROE increases because a company uses more debt while operating performance is unchanged. What is the best interpretation?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-14"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The increase necessarily proves stronger operations</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Financial leverage contributed to the increase</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Risk must have declined</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Sales must have doubled</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. Financial leverage contributed to the increase</strong></p><p>DuPont analysis separates operating performance from leverage. More leverage can increase ROE while also increasing financial risk.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-15">
+  <h3 id="question-15"><span class="prep-number">15.</span> Which ratio most directly measures how efficiently assets generate sales?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-15"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Asset turnover</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Debt-to-equity</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Current ratio</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Dividend yield</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. Asset turnover</strong></p><p>Asset turnover compares sales with the asset base, often using average total assets.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-16">
+  <h3 id="question-16"><span class="prep-number">16.</span> Why might an analyst use average equity when calculating annual ROE?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-16"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It eliminates all accounting differences</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It guarantees a higher ratio</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It removes debt from the firm</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>It better matches a year of income with capital employed during that year</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. It better matches a year of income with capital employed during that year</strong></p><p>Income is earned over a period, while equity is measured at dates. Average equity better represents the base supporting income throughout the period.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M05 Time value of money</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-17">
+  <h3 id="question-17"><span class="prep-number">17.</span> At a 10% annual discount rate, what is the present value of $110 received one year from today?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-17"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>$90</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>$100</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>$110</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>$121</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. $100</strong></p><p>PV = FV ÷ (1 + r) = 110 ÷ 1.10 = $100.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-18">
+  <h3 id="question-18"><span class="prep-number">18.</span> Holding a future cash flow and its payment date constant, what happens to its present value when the discount rate increases?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-18"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It increases</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It is unchanged</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It decreases</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>It becomes equal to the future cash flow</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. It decreases</strong></p><p>A higher discount rate increases the denominator in PV = FV ÷ (1 + r)ⁿ, so the same future cash flow has a lower present value.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-19">
+  <h3 id="question-19"><span class="prep-number">19.</span> Which payment pattern describes an annuity due?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-19"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Equal payments at the beginning of each period</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>One payment at maturity only</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Unequal payments at random dates</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Equal payments at the end of each period</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. Equal payments at the beginning of each period</strong></p><p>An annuity due pays at the beginning of each period. An ordinary annuity pays at the end.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-20">
+  <h3 id="question-20"><span class="prep-number">20.</span> Before adding the values of cash flows occurring at different dates, what should an analyst do?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-20"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Ignore the dates</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Use the largest interest rate available</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Treat every amount as a current balance</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Move the cash flows to a common valuation date</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. Move the cash flows to a common valuation date</strong></p><p>Cash flows at different dates are not directly comparable. Compounding or discounting puts them at a common date.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M06 Bonds interest rates and yields</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-21">
+  <h3 id="question-21"><span class="prep-number">21.</span> Required yields rise for an existing fixed-rate bond with unchanged promised payments. What generally happens to its price?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-21"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It rises</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It falls</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It must stay at par</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Its coupon payment automatically rises</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. It falls</strong></p><p>A higher required yield discounts the same promised cash flows more heavily, lowering the bond’s price.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-22">
+  <h3 id="question-22"><span class="prep-number">22.</span> A bond has a 7% coupon rate while its required yield is 5%. Assuming a standard bond, how should it trade?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-22"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>At a premium to par</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>At a discount to par</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>At zero</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Always exactly at par</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. At a premium to par</strong></p><p>The bond’s coupon is attractive relative to the required yield, so investors generally pay more than par.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-23">
+  <h3 id="question-23"><span class="prep-number">23.</span> A $1,000 face-value bond has a 6% annual coupon rate and pays once a year. What is the annual coupon payment?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-23"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>$6</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>$16.67</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>$60</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>$600</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. $60</strong></p><p>Annual coupon = face value × coupon rate = $1,000 × 0.06 = $60.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-24">
+  <h3 id="question-24"><span class="prep-number">24.</span> What does a widening corporate credit spread most directly suggest, other things equal?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-24"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The coupon rate on every existing bond has changed</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>All interest-rate risk has disappeared</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>The issuer has no repayment obligations</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Investors require more compensation for credit and related risks</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. Investors require more compensation for credit and related risks</strong></p><p>A wider spread means investors demand a larger yield premium over the reference yield. It is not automatically a change in the existing bond’s coupon.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M07 Equity valuation and going public</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-25">
+  <h3 id="question-25"><span class="prep-number">25.</span> Which investors hold the residual claim after more senior claims are satisfied?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-25"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Common shareholders</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Secured lenders</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Bondholders</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Trade creditors</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. Common shareholders</strong></p><p>Common shareholders receive the residual value after contractual and other senior claims are met.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-26">
+  <h3 id="question-26"><span class="prep-number">26.</span> For the constant-growth dividend model to produce a meaningful positive value, which condition is required?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-26"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Growth exceeds required return forever</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Growth equals required return</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Required return exceeds perpetual dividend growth</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Dividends must be zero</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. Required return exceeds perpetual dividend growth</strong></p><p>The constant-growth model uses price = next dividend ÷ (required return − perpetual growth). With a positive next dividend, the required return must exceed the perpetual growth rate.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-27">
+  <h3 id="question-27"><span class="prep-number">27.</span> A firm issues new shares and uses the cash to retire debt. Which effect is most direct?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-27"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Total shares necessarily decrease</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Debt falls and the equity base increases</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Every shareholder’s ownership percentage rises</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>All operating risk disappears</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. Debt falls and the equity base increases</strong></p><p>New equity provides cash that can pay down debt. Existing shareholders may own a smaller percentage even as the financing mix becomes less debt-heavy.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-28">
+  <h3 id="question-28"><span class="prep-number">28.</span> An IPO’s first-day trading price exceeds its offering price. Which statement best distinguishes the two prices?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-28"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The issuer automatically receives the first-day price for all offered shares</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The prices must be identical</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>The offering price is an accounting book value</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The offering price sets the initial sale terms; secondary trading then reflects market demand</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. The offering price sets the initial sale terms; secondary trading then reflects market demand</strong></p><p>The initial offering and subsequent secondary-market trades are different transactions. A higher trading price does not automatically increase the issuer’s initial proceeds.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M08 Capital budgeting</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-29">
+  <h3 id="question-29"><span class="prep-number">29.</span> Which cost should generally be excluded from a new project decision?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-29"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Revenue lost from another product because of the project</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>A recoverable working-capital investment</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>A research expense paid last year that cannot be recovered</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The value of an alternative use of a company asset</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. A research expense paid last year that cannot be recovered</strong></p><p>An unrecoverable past research cost is sunk and is not changed by accepting or rejecting the new project.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-30">
+  <h3 id="question-30"><span class="prep-number">30.</span> A project has a positive NPV at the appropriate required return. What does this indicate?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-30"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It is expected to add value</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It has no risk</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It pays back immediately</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Its accounting income is positive in every year</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. It is expected to add value</strong></p><p>Positive NPV means discounted expected benefits exceed costs at the required return. It is not a guarantee or a statement that risk is zero.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-31">
+  <h3 id="question-31"><span class="prep-number">31.</span> What is a key limitation of simple payback?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-31"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It uses every cash flow forever</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It always equals NPV</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It requires market-value weights</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>It ignores cash flows after the payback point and the time value of money</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. It ignores cash flows after the payback point and the time value of money</strong></p><p>Simple payback emphasizes recovery speed but omits later cash flows and does not discount them.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-32">
+  <h3 id="question-32"><span class="prep-number">32.</span> An analyst tests a recession case with lower sales, weaker margins and slower collections together. What is this?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-32"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>A single-variable sensitivity test</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Scenario analysis</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>A sunk-cost calculation</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>A dividend declaration</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. Scenario analysis</strong></p><p>Scenario analysis combines related assumptions into a coherent case, unlike changing just one input at a time.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M12 Risk return and CAPM</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-33">
+  <h3 id="question-33"><span class="prep-number">33.</span> A share bought for $50 pays a $2 dividend and is sold for $53. What is its holding-period return?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-33"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>4%</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>6%</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>10%</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>12%</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. 10%</strong></p><p>HPR = (ending price − beginning price + dividend) ÷ beginning price = (53 − 50 + 2) ÷ 50 = 10%.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-34">
+  <h3 id="question-34"><span class="prep-number">34.</span> Which risk is most directly reduced by holding a well-diversified portfolio?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-34"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Firm-specific risk</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>All economy-wide risk</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>The risk-free rate</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>All market-price changes</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. Firm-specific risk</strong></p><p>Diversification offsets some company-specific outcomes. Systematic risks affect many holdings and cannot generally be diversified away.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-35">
+  <h3 id="question-35"><span class="prep-number">35.</span> What does beta primarily measure?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-35"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The stock’s total dollar profit</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The firm’s dividend rate</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Every source of return volatility</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Sensitivity to movements in the market</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. Sensitivity to movements in the market</strong></p><p>Beta measures a stock’s sensitivity to market returns. Standard deviation measures its total standalone volatility.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-36">
+  <h3 id="question-36"><span class="prep-number">36.</span> A portfolio invests 50% in a stock with beta 0.8 and 50% in a stock with beta 1.2. What is portfolio beta?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-36"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>0.4</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>1.0</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>1.6</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>2.0</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. 1.0</strong></p><p>Portfolio beta = 0.50 × 0.8 + 0.50 × 1.2 = 0.4 + 0.6 = 1.0.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M13 Weighted average cost of capital</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-37">
+  <h3 id="question-37"><span class="prep-number">37.</span> Which weights are generally appropriate when estimating a market-based WACC?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-37"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Only historical book values</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Only the number of securities issued</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Market values of the financing sources</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Equal weights regardless of financing mix</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. Market values of the financing sources</strong></p><p>Market-value weights reflect the current values of the capital provided by investors.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-38">
+  <h3 id="question-38"><span class="prep-number">38.</span> A firm’s pretax cost of debt is 8% and its tax rate is 25%. Assuming the interest tax deduction applies, what is the after-tax cost of debt?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-38"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>2%</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>6%</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>8%</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>10%</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. 6%</strong></p><p>After-tax debt cost = rd × (1 − T) = 8% × 0.75 = 6%.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-39">
+  <h3 id="question-39"><span class="prep-number">39.</span> A company evaluates a project much riskier than its existing business. What is the best treatment of the discount rate?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-39"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Use a rate appropriate to the project’s risk</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Always use zero</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Use the existing WACC without considering risk differences</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Use last year’s dividend yield only</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. Use a rate appropriate to the project’s risk</strong></p><p>Required return should match project risk. Company WACC is a useful benchmark only when the project has comparable risk and financing assumptions.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-40">
+  <h3 id="question-40"><span class="prep-number">40.</span> Why should the cost of debt in WACC reflect current borrowing conditions rather than only an old bond’s coupon?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-40"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Coupons never require payment</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Tax rates always equal coupon rates</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Market conditions do not affect financing</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Investors’ current required return is the relevant opportunity cost</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. Investors’ current required return is the relevant opportunity cost</strong></p><p>A historical coupon reflects terms set earlier. Current required yields better measure the opportunity cost of debt capital today.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>M14 Capital structure and payout decisions</span><small>4 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-41">
+  <h3 id="question-41"><span class="prep-number">41.</span> What is a central tradeoff when a company adds debt?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-41"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Possible tax benefits versus greater fixed-payment and distress risk</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Guaranteed profit versus no cost</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Lower obligations in every state of the economy</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Elimination of all operating risk</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. Possible tax benefits versus greater fixed-payment and distress risk</strong></p><p>Debt may create an interest tax benefit, but it also increases contractual obligations and can make weak operating outcomes more damaging.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-42">
+  <h3 id="question-42"><span class="prep-number">42.</span> Why test interest coverage in a downside scenario before borrowing more?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-42"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>To prove stock prices cannot fall</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>To eliminate taxes</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>To assess whether weaker earnings could strain debt-service capacity</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>To make accounting earnings equal cash automatically</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. To assess whether weaker earnings could strain debt-service capacity</strong></p><p>Stress testing shows how weaker operating results could reduce the cushion available to meet interest obligations.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-43">
+  <h3 id="question-43"><span class="prep-number">43.</span> New shares are sold to outside investors while an existing owner buys none. What generally happens to that owner’s percentage ownership?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-43"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It always increases</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It decreases</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It cannot change</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>It becomes exactly zero</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. It decreases</strong></p><p>With more shares outstanding and the owner’s share count unchanged, the owner holds a smaller percentage of the firm.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-44">
+  <h3 id="question-44"><span class="prep-number">44.</span> A buyback raises EPS because fewer shares remain outstanding. What can be concluded from EPS alone?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-44"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The buyback necessarily created value</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The firm’s operating cash flow necessarily increased</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Its risk necessarily fell</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Not enough to determine whether the buyback created value</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. Not enough to determine whether the buyback created value</strong></p><p>A smaller share count can mechanically increase EPS. Value also depends on the repurchase price, financing, opportunity costs and underlying cash flows.</p></template>
+</article></div></details>
+<details class="prep-panel prep-topic"><summary><span>Mixed cumulative practice</span><small>11 questions</small></summary><div class="prep-question-list"><article class="prep-question" data-question aria-labelledby="question-45">
+  <h3 id="question-45"><span class="prep-number">45.</span> The risk-free rate is 3%, market risk premium is 5%, and beta is 1.2. What required return does CAPM imply?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-45"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>9%</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>6%</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>8%</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>12%</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. 9%</strong></p><p>M12: Required return = risk-free rate + beta × market risk premium = 3% + 1.2 × 5% = 9%.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-46">
+  <h3 id="question-46"><span class="prep-number">46.</span> A company’s operating working-capital investment increases, with other cash-flow components unchanged. What is the immediate effect on free cash flow?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-46"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>It increases because all assets are cash</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>It decreases because more cash is tied up in operations</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>It is unchanged under all circumstances</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>It becomes equal to net income</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. It decreases because more cash is tied up in operations</strong></p><p>M03: An increase in operating working capital is generally a use of cash and is subtracted when calculating free cash flow.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-47">
+  <h3 id="question-47"><span class="prep-number">47.</span> An analyst uses a peer P/E multiple of 15 and expected EPS of $4. What price estimate follows?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-47"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>$3.75</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>$60</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span> $19</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>$150</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. $60</strong></p><p>M07: Estimated price = comparable P/E × EPS = 15 × $4 = $60. The estimate depends on how comparable the peer firms and earnings measure are.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-48">
+  <h3 id="question-48"><span class="prep-number">48.</span> Why might a corporation’s board review a manager’s proposed acquisition closely?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-48"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>Managers and shareholders can have different incentives</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Every acquisition must be profitable</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Board review replaces all market competition</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Debt holders have no financial interest in the firm</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. Managers and shareholders can have different incentives</strong></p><p>M01: Board oversight can help address agency conflicts and ensure decisions are evaluated for the firm’s owners rather than managers’ personal goals.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-49">
+  <h3 id="question-49"><span class="prep-number">49.</span> A firm is financed with 60% equity costing 10% and 40% debt costing 5% after tax. What is WACC?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-49"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>5.0%</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>6.0%</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>8.0%</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>15.0%</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. 8.0%</strong></p><p>M13: WACC = 0.60 × 10% + 0.40 × 5% = 6% + 2% = 8%. The debt cost is already after tax, so it should not be tax-adjusted again.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-50">
+  <h3 id="question-50"><span class="prep-number">50.</span> Two otherwise identical cash-flow streams pay the same amounts, but one pays at the beginning rather than the end of each period. At a positive rate, which has the higher present value?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-50"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The beginning-of-period stream</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The end-of-period stream</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>They must be equal</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Neither can be valued</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="A"><p><strong data-result-text></strong> Correct answer: <strong>A. The beginning-of-period stream</strong></p><p>M05: Receiving the same cash earlier raises its present value. An annuity due is therefore worth more than the corresponding ordinary annuity at a positive rate.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-51">
+  <h3 id="question-51"><span class="prep-number">51.</span> A company has issued 1,000 shares and holds 100 as treasury stock. How many shares are outstanding?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-51"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>1,100</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>900</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>1,000</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>100</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="B"><p><strong data-result-text></strong> Correct answer: <strong>B. 900</strong></p><p>M14: Outstanding shares = issued shares − treasury shares = 1,000 − 100 = 900. Treasury shares are held by the company rather than outside shareholders.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-52">
+  <h3 id="question-52"><span class="prep-number">52.</span> A firm needs short-term funding for a seasonal cash gap. Which market category most closely fits that need?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-52"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The market for perpetual equity only</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The market for real estate only</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>The money market</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>The market for 30-year bonds only</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. The money market</strong></p><p>M02: Money markets generally support short-term borrowing and lending, while capital markets support longer-term funding.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-53">
+  <h3 id="question-53"><span class="prep-number">53.</span> A project costs $90 today and has expected future cash flows with a present value of $105 at the required return. What is its NPV?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-53"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>−$15</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>$90</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>$105</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>$15</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. $15</strong></p><p>M08: NPV = present value of future cash flows − initial cost = $105 − $90 = $15. The positive result indicates expected value added at the chosen required return.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-54">
+  <h3 id="question-54"><span class="prep-number">54.</span> Two retailers have similar profit margins, but one produces more sales per dollar of assets. Which DuPont component best explains the difference?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-54"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The tax rate only</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>The number of shares only</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>Dividend payout</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Asset turnover</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="D"><p><strong data-result-text></strong> Correct answer: <strong>D. Asset turnover</strong></p><p>M04: Asset turnover measures sales relative to the assets used to generate them. It captures this efficiency difference.</p></template>
+</article>
+<article class="prep-question" data-question aria-labelledby="question-55">
+  <h3 id="question-55"><span class="prep-number">55.</span> Two bonds have similar credit quality, but one has a longer duration. Which is generally more sensitive to a small change in market yields?</h3>
+  <div class="prep-choices" role="group" aria-labelledby="question-55"><button type="button" data-choice="A" aria-pressed="false"><span class="prep-letter">A.</span> <span>The shorter-duration bond</span></button><button type="button" data-choice="B" aria-pressed="false"><span class="prep-letter">B.</span> <span>Both must have zero sensitivity</span></button><button type="button" data-choice="C" aria-pressed="false"><span class="prep-letter">C.</span> <span>The longer-duration bond</span></button><button type="button" data-choice="D" aria-pressed="false"><span class="prep-letter">D.</span> <span>Duration does not relate to price sensitivity</span></button></div>
+  <div class="prep-feedback" data-feedback aria-live="polite" aria-atomic="true"></div>
+  <template data-response="C"><p><strong data-result-text></strong> Correct answer: <strong>C. The longer-duration bond</strong></p><p>M06: Duration summarizes interest-rate sensitivity. Other things equal, longer duration implies a larger percentage price response to a small yield change.</p></template>
+</article></div></details></div>
+    </section>
+  </main>
+  <footer><strong>BUS311 · Exam prep</strong><a href="../">Return to the course hub</a></footer>
+</body>
+</html>

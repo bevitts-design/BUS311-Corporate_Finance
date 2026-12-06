@@ -1,0 +1,1864 @@
+{
+  "introduction": [
+    {
+      "type": "text",
+      "text": "Use this guide to review the 11 Fall 2026 lessons. The module reviews connect classroom ideas to the student workbooks and show how to set up the key formulas. Use the practice questions to test your reasoning."
+    },
+    {
+      "type": "heading",
+      "text": "Where to start"
+    },
+    {
+      "type": "text",
+      "text": "M09–M11 were reserved for review and assessment in the Fall 2026 course pathway. Use Canvas for instructor directions on final-exam coverage and format."
+    },
+    {
+      "type": "heading",
+      "text": "How to study with the files"
+    },
+    {
+      "type": "item",
+      "text": "1. Open the linked slides and predict the direction of the result before looking at the calculation."
+    },
+    {
+      "type": "item",
+      "text": "2. Rebuild one calculation in a copy of the student workbook. Label the units, dates, inputs, and cash-flow signs. Keep full precision in formulas and round the displayed result."
+    },
+    {
+      "type": "item",
+      "text": "3. Explain the result in one sentence. Name the decision, the financial evidence supporting it, and one assumption that could change your conclusion."
+    },
+    {
+      "type": "text",
+      "text": "Excel entries beginning with “=” are ready to type when they use numbers or actual cells. Entries with names such as “hurdle” or “stock_returns” are patterns. Replace those names with your own cells or ranges."
+    },
+    {
+      "type": "callout",
+      "label": "Memory Trick",
+      "text": "Predict → rebuild → explain",
+      "steps": [
+        "Slides",
+        "Excel",
+        "Decision"
+      ],
+      "connector": "→"
+    }
+  ],
+  "notes": [
+    {
+      "id": "m01-m02",
+      "title": "M01–M02 · Corporate finance and markets",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "M01 · The CFO’s decisions"
+        },
+        {
+          "type": "text",
+          "text": "An investment decision asks which long-term assets or projects to fund. A financing decision asks where to get the money and what claims to issue. A payout decision asks how much cash to retain or return through dividends or buybacks. Working capital management keeps day-to-day operations funded."
+        },
+        {
+          "type": "text",
+          "text": "Agency problems arise when managers’ incentives diverge from owners’ interests. Use the commission example from class to explain how the pay structure could change the agent’s behavior. Describe how a board, disclosure, or compensation design could improve oversight."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Course slides",
+              "href": "../01-INTRO/M01/bus311-intro-m01-l01-slides.html"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "M02 · Markets, institutions, and ethics"
+        },
+        {
+          "type": "text",
+          "text": "Primary issuance sends investor cash to the issuer when it sells new securities. In a typical secondary-market trade, cash goes to the selling investor. Banks, funds, brokers, and exchanges help channel savings, pool risk, support liquidity, or make trading and price discovery possible. Money markets generally handle short-term financing. Capital markets handle longer-term debt and equity."
+        },
+        {
+          "type": "text",
+          "text": "In the Apple market-cap exercise, use the Stock Tickers tab and the Excel Stocks data type. Match the issuer, share class, exchange, quote date, and units before reconciling your calculation to a reported value. Document the field and date and flag any discrepancy you cannot explain."
+        },
+        {
+          "type": "formula",
+          "text": "Market capitalization = share price × shares outstanding"
+        },
+        {
+          "type": "formula",
+          "text": "Price change (%) = current price ÷ previous close − 1"
+        },
+        {
+          "type": "formula",
+          "text": "Simple enterprise value bridge = market cap + debt − excess cash"
+        },
+        {
+          "type": "text",
+          "text": "Market capitalization measures common equity. Enterprise value measures operating value and may require other claim adjustments when they are material."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself A firm issues 5 million new shares, then an investor resells some the next day. Which transaction sends cash to the firm? If price falls 10% with shares unchanged, market cap also falls 10%."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Course slides",
+              "href": "../01-INTRO/M02/bus311-intro-m02-l01-slides.html"
+            },
+            {
+              "label": "Apple market-cap workbook",
+              "href": "../01-INTRO/M02/bus311-intro-m02-l01-market-cap-activity.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Exam Tip",
+          "text": "Primary issuance sends cash to the issuer.",
+          "steps": [
+            "Investors",
+            "Cash paid",
+            "Issuer"
+          ],
+          "connector": "→"
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "title": "M03 · Financial statements and cash flow",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Use the balance sheet for assets, liabilities, and equity at a date. Use the income statement for performance over a period. Use the cash-flow statement to explain the change in cash through operating, investing, and financing activity."
+        },
+        {
+          "type": "formula",
+          "text": "Assets = liabilities + equity"
+        },
+        {
+          "type": "formula",
+          "text": "Common-size income statement = line item ÷ revenue"
+        },
+        {
+          "type": "formula",
+          "text": "Common-size balance sheet = line item ÷ total assets"
+        },
+        {
+          "type": "formula",
+          "text": "Year-over-year growth = current period ÷ prior period − 1"
+        },
+        {
+          "type": "text",
+          "text": "Growth rates with zero or negative base values need context. In the Caterpillar exercise, match annual reporting periods, dates, units, and definitions in FactSet and the 10-K. Use Student CAT Wksht to check historical numbers and growth before interpreting them."
+        },
+        {
+          "type": "heading",
+          "text": "From accounting profit to investor cash flow"
+        },
+        {
+          "type": "formula",
+          "text": "Operating NWC = operating current assets − operating current liabilities"
+        },
+        {
+          "type": "formula",
+          "text": "Δ operating NWC = ending operating NWC − beginning operating NWC"
+        },
+        {
+          "type": "formula",
+          "text": "NOPAT = EBIT × (1 − tax rate)"
+        },
+        {
+          "type": "formula",
+          "text": "FCFF = NOPAT + D&A − CapEx − Δ operating NWC"
+        },
+        {
+          "type": "formula",
+          "text": "FCFE = net income + D&A − CapEx − Δ operating NWC + net borrowing"
+        },
+        {
+          "type": "text",
+          "text": "D&A is depreciation and amortization. CapEx is capital expenditure. Net borrowing equals debt issued less principal repaid. A rise in inventory ties up cash and generally reduces FCFF, all else equal. Discount FCFF at WACC and FCFE at the cost of equity. The chapter’s cash flow from assets can use actual taxes in its operating cash flow calculation. The FCFF valuation formula uses taxes on EBIT, so keep the tax conventions visible when comparing the two."
+        },
+        {
+          "type": "heading",
+          "text": "Workbook route"
+        },
+        {
+          "type": "text",
+          "text": "In the Coastal Outfitters workbook, start with Inputs and Cash Flow. Use Decision Memo to distinguish positive FCFE from cash available for an additional payout after protecting the minimum reserve. Predict the inventory effect, change Inputs!C17, explain the result, and restore the original input. Statement Extension is optional."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself Can net income rise while cash available for distribution falls? Identify a working-capital or investment change that could cause this."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Course slides",
+              "href": "../01-INTRO/M03/bus311-intro-m03-l01-slides.html"
+            },
+            {
+              "label": "Coastal cash-flow workbook",
+              "href": "../01-INTRO/M03/bus311-intro-m03-l01-starter.xlsx"
+            },
+            {
+              "label": "Caterpillar FactSet activity",
+              "href": "../01-INTRO/M03/bus311-intro-m03-l01-factset-cat-activity.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Memory Trick",
+          "text": "FCFF uses WACC. FCFE uses the cost of equity.",
+          "steps": [
+            "EBIT",
+            "NOPAT",
+            "FCFF"
+          ],
+          "connector": "→"
+        }
+      ]
+    },
+    {
+      "id": "m04",
+      "title": "M04 · Ratio analysis and performance",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Start in Class Practice, then use Company Data and Student Calculations to compare TechStyle Retail and Urban Goods. Explain what drove the result before recommending a next step."
+        },
+        {
+          "type": "heading",
+          "text": "Eight core ratios in Student Calculations"
+        },
+        {
+          "type": "formula",
+          "text": "Current ratio = current assets ÷ current liabilities"
+        },
+        {
+          "type": "formula",
+          "text": "Gross margin = gross profit ÷ revenue"
+        },
+        {
+          "type": "formula",
+          "text": "Net profit margin = net income ÷ revenue"
+        },
+        {
+          "type": "formula",
+          "text": "ROE = net income ÷ average total equity"
+        },
+        {
+          "type": "formula",
+          "text": "Debt ratio = short- and long-term interest-bearing debt ÷ ending total assets"
+        },
+        {
+          "type": "formula",
+          "text": "Average equity multiplier = average total assets ÷ average total equity"
+        },
+        {
+          "type": "formula",
+          "text": "Asset turnover = revenue ÷ average total assets"
+        },
+        {
+          "type": "formula",
+          "text": "Interest coverage = EBIT ÷ interest expense"
+        },
+        {
+          "type": "text",
+          "text": "Match the annual periods for EBIT and interest. Current ratio and coverage are multiples. Margins and ROE are percentages. Use beginning and ending balances for the averages specified in the workbook. The optional quick ratio uses (current assets − inventory) ÷ current liabilities in this workbook."
+        },
+        {
+          "type": "heading",
+          "text": "DuPont separates three reasons for ROE"
+        },
+        {
+          "type": "formula",
+          "text": "DuPont ROE = net margin × asset turnover × equity multiplier"
+        },
+        {
+          "type": "text",
+          "text": "Work through DuPont & Driver and compare its result with direct ROE. Use Ratio Dashboard and Checks & Recommendation to audit your conclusion. If DuPont does not tie out before rounding, check that the same average assets and average equity flow through both calculations."
+        },
+        {
+          "type": "text",
+          "text": "Worked check A 5% margin, 2.0× asset turnover, and 2.0× equity multiplier produce 20% ROE. If the multiplier rises to 3.0× with the other inputs unchanged, ROE rises to 30% because of leverage."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself Two firms report 20% ROE, but one has much higher leverage. What other evidence would you check before making the same recommendation for both?"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Course slides",
+              "href": "../01-INTRO/M04/bus311-intro-m04-l01-slides.html"
+            },
+            {
+              "label": "Retailer ratio workbook",
+              "href": "../01-INTRO/M04/bus311-intro-m04-l01-starter.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Exam Tip",
+          "text": "Use consistent average balances in DuPont.",
+          "steps": [
+            "Net margin",
+            "Asset turnover",
+            "Equity multiplier"
+          ],
+          "connector": "×"
+        }
+      ]
+    },
+    {
+      "id": "m05",
+      "title": "M05 · Time value of money",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Draw the timeline first. Mark today as period 0, show cash paid and received with opposite signs, then match the rate to the payment or compounding interval. Compare options at the same date."
+        },
+        {
+          "type": "heading",
+          "text": "Choose the Excel function by what you need"
+        },
+        {
+          "type": "formula",
+          "text": "=FV(rate,nper,pmt,pv,type)   Future value"
+        },
+        {
+          "type": "formula",
+          "text": "=PV(rate,nper,pmt,fv,type)   Present value"
+        },
+        {
+          "type": "formula",
+          "text": "=PMT(rate,nper,pv,fv,type)   Level periodic payment"
+        },
+        {
+          "type": "formula",
+          "text": "=RATE(nper,pmt,pv,fv,type)   Implied rate per period"
+        },
+        {
+          "type": "formula",
+          "text": "=NPER(rate,pmt,pv,fv,type)   Number of periods"
+        },
+        {
+          "type": "text",
+          "text": "Use pmt = 0 for a single lump sum. For recurring payments, use type = 0 for end-of-period payments and type = 1 for beginning-of-period payments. If a loan has payments plus a final balloon, put each at the correct point on the timeline."
+        },
+        {
+          "type": "heading",
+          "text": "Rate conversions and perpetuities"
+        },
+        {
+          "type": "formula",
+          "text": "Periodic rate = nominal APR ÷ periods per year"
+        },
+        {
+          "type": "formula",
+          "text": "Effective annual rate = (1 + periodic rate) ^ periods per year − 1"
+        },
+        {
+          "type": "formula",
+          "text": "Real rate = (1 + nominal rate) ÷ (1 + inflation) − 1"
+        },
+        {
+          "type": "formula",
+          "text": "Level perpetuity PV = first periodic payment ÷ periodic required return"
+        },
+        {
+          "type": "text",
+          "text": "Worked check The Canva deck’s $500 annual perpetuity at 8% is worth $6,250 today when the first payment is a year away."
+        },
+        {
+          "type": "text",
+          "text": "In the TVM starter, use 1 Timeline-Diagnose, 2 Build-Compare, and 3 Sensitivity to compare the equipment alternatives. Use 5 Rate-Applications for RATE and NPER, and 6 Preferred-Stock for the perpetuity. The lecture models workbook also has a TVM tab."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself At a positive discount rate, which has a higher present value for the same positive payments, an ordinary annuity or an annuity due? Explain the timing."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Canva deck",
+              "href": "https://canva.link/aepd6ok1vak3p7d"
+            },
+            {
+              "label": "TVM starter",
+              "href": "../02-VALUATION/M05/bus311-valuation-m05-l01-starter.xlsx"
+            },
+            {
+              "label": "Worked lecture models",
+              "href": "../assets/lesson-media/excel/bus311-lecture-models.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Common Mistake",
+          "text": "Match the rate to the payment interval."
+        }
+      ]
+    },
+    {
+      "id": "m06",
+      "title": "M06 · Bond valuation and yield",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Coupon rate determines the promised coupon. Market yield determines the discount rate and price. At issuance or on a coupon date in the class model, price is the present value of the coupon stream plus the present value of principal at maturity."
+        },
+        {
+          "type": "formula",
+          "text": "Periodic coupon = face value × annual coupon rate ÷ payments per year"
+        },
+        {
+          "type": "formula",
+          "text": "Period count = years to maturity × payments per year"
+        },
+        {
+          "type": "formula",
+          "text": "Price = −PV(periodic_yield,nper,coupon,face)"
+        },
+        {
+          "type": "formula",
+          "text": "Nominal annual YTM = RATE(nper,coupon,−price,face) × payments_per_year"
+        },
+        {
+          "type": "formula",
+          "text": "Current yield = annual coupon dollars ÷ current price"
+        },
+        {
+          "type": "text",
+          "text": "At the same payment frequency, yield above the coupon rate means a discount price. Yield below the coupon rate means a premium price. Current yield only measures coupon income relative to price. YTM also reflects convergence toward face value if promised payments are made."
+        },
+        {
+          "type": "heading",
+          "text": "Rebuild the Canva examples"
+        },
+        {
+          "type": "text",
+          "text": "Use Example 1 - At Par, Example 2 - Premium, and Example 3 - Discount in the bond starter. The three-year bond has $1,000 face value and a 5% annual coupon. Keep its payments fixed and change market yield from 5% to 3% or 7%. In Example 3 - Discount, B19 can use =-PV(B8/B10,B9*B10,B6*B7/B10,B6). Check it against the discounted-cash-flow schedule."
+        },
+        {
+          "type": "text",
+          "text": "Worked check The price is $1,000.00 at 5%, $1,056.57 at 3%, and $947.51 at 7%."
+        },
+        {
+          "type": "heading",
+          "text": "Explain the risk to the right audience"
+        },
+        {
+          "type": "text",
+          "text": "Longer maturity and a lower coupon generally increase price sensitivity, holding other conditions comparable. A downgrade can widen the credit spread and lower price even if benchmark rates stay fixed. The Meridian case asks what new borrowing does to the issuer’s leverage, interest coverage, and room to finance future needs."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself Treasury yield is unchanged and the credit spread widens. What happens to required yield and the price of an outstanding fixed-rate bond?"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Canva deck",
+              "href": "https://canva.link/8gjk5qgp756bz9x"
+            },
+            {
+              "label": "Bond starter",
+              "href": "../02-VALUATION/M06/bus311-valuation-m06-l01-starter.xlsx"
+            },
+            {
+              "label": "Yield and downgrade practice",
+              "href": "../02-VALUATION/M06/bus311-valuation-m06-l01-bond-practice.xlsx"
+            },
+            {
+              "label": "Meridian case",
+              "href": "../02-VALUATION/M06/bus311-valuation-m06-l01-meridian-bond-case.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Exam Tip",
+          "text": "When yield rises, a fixed-rate bond’s price falls."
+        }
+      ]
+    },
+    {
+      "id": "m07",
+      "title": "M07 · Equity valuation and the Apex IPO",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Common shares are a residual ownership claim. Value dividends or other cash flows to common equity at the cost of equity. Use FCFF and WACC when valuing the operations that support all investor claims."
+        },
+        {
+          "type": "heading",
+          "text": "Match the method to the evidence"
+        },
+        {
+          "type": "formula",
+          "text": "One-period stock value = (next dividend + expected sale price) ÷ (1 + rₑ)"
+        },
+        {
+          "type": "formula",
+          "text": "Gordon growth value = D₁ ÷ (rₑ − g), with rₑ > g"
+        },
+        {
+          "type": "formula",
+          "text": "If given the latest dividend D₀, next dividend D₁ = D₀ × (1 + g)"
+        },
+        {
+          "type": "formula",
+          "text": "Comparable implied share price = peer P/E × company EPS"
+        },
+        {
+          "type": "formula",
+          "text": "EPS = earnings available to common ÷ weighted-average common shares"
+        },
+        {
+          "type": "text",
+          "text": "In a multistage dividend model, discount the explicit dividends and the terminal share value. The terminal value uses the first dividend after the explicit forecast. A P/E comparison needs compatible EPS periods and sensible peers. A negative or zero EPS does not support an ordinary positive P/E valuation."
+        },
+        {
+          "type": "text",
+          "text": "Worked check The Canva Gordon example uses D₁ = $2.00, rₑ = 10%, and g = 4%. The implied price is $33.33. If growth falls to 3% with D₁ fixed, price falls to $28.57."
+        },
+        {
+          "type": "heading",
+          "text": "Trace the IPO through the revised Apex workbook"
+        },
+        {
+          "type": "text",
+          "text": "Start in Tab 1 – Assumptions, then compare valuation methods in Tab 2 – Valuation. Use Tab 2a – Earnings and Tab 3 – Scenario Analysis to connect debt repayment, interest, and share count. Compare the resulting ratios in Tab 4 – Ratio Analysis. Apex uses simplified ending-balance ROA and ROE. M04 uses averages for its performance analysis."
+        },
+        {
+          "type": "formula",
+          "text": "Gross primary proceeds = offer price × new shares"
+        },
+        {
+          "type": "formula",
+          "text": "Net issuer proceeds = gross primary proceeds − issuance fees"
+        },
+        {
+          "type": "formula",
+          "text": "Existing holders’ post-issue stake = their shares ÷ post-issue shares"
+        },
+        {
+          "type": "text",
+          "text": "The Apex scenario uses its stated diluted shares. Total earnings can rise as interest falls while EPS falls if the denominator grows faster. Keep dollars and shares on compatible scales and reconcile sources with uses."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself If Apex uses net proceeds to repay debt, what happens to interest expense? What else do you need to know to predict the change in EPS?"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Canva deck",
+              "href": "https://canva.link/l0cxkg6qcx8ci0x"
+            },
+            {
+              "label": "Revised Apex workbook",
+              "href": "../02-VALUATION/M07/Apex-IPO-student-activity.xlsx"
+            },
+            {
+              "label": "Apex assignment guide",
+              "href": "../02-VALUATION/M07/bus311-valuation-m07-l01-apex-guide.docx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Common Mistake",
+          "text": "When given D₀, compute D₁ before using Gordon growth.",
+          "steps": [
+            "Gross proceeds",
+            "Less fees",
+            "Net proceeds"
+          ],
+          "connector": "→"
+        }
+      ]
+    },
+    {
+      "id": "m08",
+      "title": "M08 · Capital budgeting and project selection",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Build incremental after-tax cash flows. Include opportunity costs, changes in operating working capital, cannibalized sales where material, and terminal effects such as after-tax salvage and working-capital recovery. Exclude sunk costs and charges that do not change. When discounting project FCFF at WACC, keep interest and borrowing out of operating project cash flows."
+        },
+        {
+          "type": "heading",
+          "text": "Excel and the decision rules"
+        },
+        {
+          "type": "formula",
+          "text": "=NPV(hurdle,C7:E7)+B7   In NPV w Salvage Value, enter signed Year 0 in B7."
+        },
+        {
+          "type": "formula",
+          "text": "=IRR(B2:B5)   In IRR- Slide 13, the range includes the Year 0 outlay."
+        },
+        {
+          "type": "formula",
+          "text": "Profitability index = PV of future net cash flows ÷ absolute initial outlay"
+        },
+        {
+          "type": "formula",
+          "text": "Payback = full years before recovery + unrecovered cost ÷ next year’s cash flow"
+        },
+        {
+          "type": "text",
+          "text": "NPV estimates dollars created at the required return. Accept a feasible independent project with positive NPV when the assumptions are sound. For mutually exclusive alternatives, use the highest positive NPV among feasible alternatives after accounting for different risks or useful lives. IRR is the rate that makes NPV zero. Multiple cash-flow sign changes can create multiple IRRs or no usable IRR. Ordinary payback ignores discounting and the cash flows after recovery. Its fractional-year shortcut assumes cash arrives evenly during the recovery year. Under a budget cap, compare feasible bundles using total NPV, especially when projects are indivisible."
+        },
+        {
+          "type": "heading",
+          "text": "Rework an office-building example"
+        },
+        {
+          "type": "text",
+          "text": "Use Office NPV, NPV w Salvage Value, IRR- Slide 13, and Profitabiliy Index (spelling in the workbook). The salvage example places sale proceeds in the final period together with the operating cash flow. The Canva lesson also covers comparing repeatable cost-only alternatives with different useful lives."
+        },
+        {
+          "type": "formula",
+          "text": "Equivalent annual cost = PMT(rate,life,−PV_of_costs)"
+        },
+        {
+          "type": "text",
+          "text": "Use a positive PV of costs for that formula. Compare the lower annual cost when alternatives provide equivalent service and can be repeated on comparable terms."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself Two projects have the same payback but different cash flows after recovery. Which metric captures that difference at today’s date?"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Canva deck",
+              "href": "https://canva.link/chxitq45uh6ley3"
+            },
+            {
+              "label": "Chapter 8 in-class workbook",
+              "href": "../02-VALUATION/M08/bus311-valuation-m08-l01-npv-practice.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Common Mistake",
+          "text": "Keep Year 0 outside Excel’s NPV function."
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "title": "M12 · Risk, return, and CAPM",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Diversification can reduce company-specific risk. Systematic risk remains because assets can move with the market. Standard deviation measures total dispersion. Beta measures how much the stock’s return tends to move when the market return changes. High total volatility alone does not establish a high beta."
+        },
+        {
+          "type": "heading",
+          "text": "Estimate beta from paired returns"
+        },
+        {
+          "type": "formula",
+          "text": "Simple periodic price return = current price ÷ prior price − 1"
+        },
+        {
+          "type": "formula",
+          "text": "=SLOPE(stock_returns,market_returns)   Stock is y and market is x."
+        },
+        {
+          "type": "formula",
+          "text": "=CORREL(stock_returns,market_returns)"
+        },
+        {
+          "type": "formula",
+          "text": "Beta cross-check = correlation × stock STDEV.S ÷ market STDEV.S"
+        },
+        {
+          "type": "formula",
+          "text": "Portfolio beta = SUMPRODUCT(portfolio_weights,individual_betas)"
+        },
+        {
+          "type": "text",
+          "text": "On Return Data, match the stock and SPY by date and return frequency. The workbook puts market returns in column B and stock returns in column C. Use the same valid months in both ranges on Beta Analysis and omit unmatched observations. The workbook annualizes arithmetic monthly mean by ×12 and monthly standard deviation by ×√12."
+        },
+        {
+          "type": "heading",
+          "text": "Turn beta into a required return"
+        },
+        {
+          "type": "formula",
+          "text": "Market risk premium = E[Rₘ] − Rf"
+        },
+        {
+          "type": "formula",
+          "text": "CAPM required return = Rf + β × market risk premium"
+        },
+        {
+          "type": "text",
+          "text": "In the CAPM worksheet, C7 is the risk-free rate. Row 8 is labeled “Market Risk” and the corresponding notes and seeded values are inconsistent. If C8 holds expected market return, enter =C8-C7 in C9 and =C7+C10*C9 in B13. If the problem gives a market risk premium directly, use that premium in C9. Confirm that Capital Budgeting!B12 shows the CAPM result before evaluating the project."
+        },
+        {
+          "type": "text",
+          "text": "Worked check With Rf = 5%, E[Rₘ] = 12%, and beta = 1.2, the market premium is 7% and required return is 13.4%."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself A high-beta firm considers a low-risk project outside its core business. Explain why the firm’s beta could make the hurdle too high."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Canva deck",
+              "href": "https://canva.link/506xh700cbh5cvo"
+            },
+            {
+              "label": "Beta and CAPM workbook",
+              "href": "../03-FIRM-DECISIONS/M12/bus311-decisions-m12-l01-starter.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Common Mistake",
+          "text": "SLOPE uses stock returns as y and market returns as x."
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "title": "M13 · Cost of capital and WACC",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "WACC is the blended required return of the investors who fund the firm. Use current opportunity costs and market-value or target weights. Match the rate to the risk of the operating cash flows being discounted."
+        },
+        {
+          "type": "heading",
+          "text": "Build the rate in three steps"
+        },
+        {
+          "type": "formula",
+          "text": "Cost of common equity = Rf + β × market risk premium"
+        },
+        {
+          "type": "formula",
+          "text": "Dividend-model equity check = D₁ ÷ P₀ + g"
+        },
+        {
+          "type": "formula",
+          "text": "Preferred cost = annual preferred dividend ÷ current preferred price"
+        },
+        {
+          "type": "formula",
+          "text": "After-tax debt cost = current pretax debt yield × (1 − marginal tax rate)"
+        },
+        {
+          "type": "formula",
+          "text": "Component weight = component market value ÷ total market value"
+        },
+        {
+          "type": "formula",
+          "text": "WACC = equity weight × equity cost + preferred weight × preferred cost"
+        },
+        {
+          "type": "formula",
+          "text": "+ debt weight × after-tax debt cost"
+        },
+        {
+          "type": "text",
+          "text": "Use today’s marginal borrowing cost or relevant YTM instead of the historical coupon rate. In the typical class setup, only debt receives the interest tax adjustment. Use the dividend model as a cross-check when dividends and their growth support it. Excel’s =SUMPRODUCT(weights,component_costs) works when the debt cost in the cost range is already after tax."
+        },
+        {
+          "type": "text",
+          "text": "Worked check With 60% equity at 12%, 10% preferred at 8%, and 30% debt at 6% before a 25% tax rate, WACC is 9.35%."
+        },
+        {
+          "type": "heading",
+          "text": "Link the rate to a decision"
+        },
+        {
+          "type": "text",
+          "text": "Start in ADK Component Costs and ADK WACC. ADK Project Decision links the rate to B9. Build Year 0 through Year 5 in B15:B20, use =NPV(B9,B16:B20)+B15 for NPV, and =IRR(B15:B20) for IRR. The extra practice workbook separates component-cost and WACC exercises. The Canva deck also connects this rate to horizon value and enterprise valuation, which the M14 worksheets let you build."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself A core-business project and a much riskier project both show a 9% IRR. Company WACC is 8%. Explain what you still need before accepting the riskier one."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Canva deck",
+              "href": "https://canva.link/7kqtmdccz7u71jm"
+            },
+            {
+              "label": "WACC and ADK activity",
+              "href": "../03-FIRM-DECISIONS/M13/bus311-decisions-m13-l01-starter.xlsx"
+            },
+            {
+              "label": "WACC practice",
+              "href": "../03-FIRM-DECISIONS/M13/bus311-decisions-m13-l01-wacc-practice.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Exam Tip",
+          "text": "Use the after-tax cost for debt in WACC.",
+          "steps": [
+            "Component costs",
+            "Market weights",
+            "WACC"
+          ],
+          "connector": "→"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "title": "M14 · Corporate financing and equity accounts",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Pecking-order theory describes a tendency to prefer internal funds, then debt, then new equity when information asymmetry matters. Debt can provide an interest tax shield and preserve voting ownership. It also adds contractual payments, covenants, and refinancing or distress risk. New equity can preserve borrowing capacity but may dilute existing owners’ claims and voting power."
+        },
+        {
+          "type": "heading",
+          "text": "Read the equity section"
+        },
+        {
+          "type": "formula",
+          "text": "Shares outstanding = issued shares − treasury shares"
+        },
+        {
+          "type": "formula",
+          "text": "Authorized but unissued shares = authorized shares − issued shares"
+        },
+        {
+          "type": "formula",
+          "text": "Common stock at par = issued shares × par value"
+        },
+        {
+          "type": "formula",
+          "text": "APIC from an issue = shares issued × (issue price − par value)"
+        },
+        {
+          "type": "formula",
+          "text": "Common equity = par account + APIC + retained earnings − treasury stock cost"
+        },
+        {
+          "type": "formula",
+          "text": "Book value per share = common equity ÷ outstanding common shares"
+        },
+        {
+          "type": "text",
+          "text": "If the treasury-stock input is already negative, add it in the total. The ABC Industrial workbook uses that signed convention. Compare Part 1 - Base Analysis, Part 2 - New Issuance, and Part 3 - Buyback in Part 4 - Summary. A cost-method buyback held in treasury reduces cash, outstanding shares, and total equity. The issued share count stays the same in this setup. A buyback can raise or lower book value per share depending on repurchase price relative to pre-buyback book value per share."
+        },
+        {
+          "type": "heading",
+          "text": "Control and claim priority"
+        },
+        {
+          "type": "text",
+          "text": "Debt generally ranks ahead of preferred stock, which ranks ahead of common equity. A call option helps the issuer, so investors generally demand compensation. A conversion option can benefit the investor. Cumulative voting allows shareholders to concentrate votes across board seats. Dual-class shares can separate economic ownership from voting control."
+        },
+        {
+          "type": "text",
+          "text": "Use Cashflow by Project in the corporate-decision workbook after setting WACC on Inputs. Compare NPV, IRR, PI, and payback before making your project and financing recommendation."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Canva deck",
+              "href": "https://canva.link/02gyubt5zahdrh4"
+            },
+            {
+              "label": "Equity-accounts workbook",
+              "href": "../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-equity-accounts-activity.xlsx"
+            },
+            {
+              "label": "Corporate project decision",
+              "href": "../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-corporate-decision-activity.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Memory Trick",
+          "text": "Outstanding shares = issued shares − treasury shares.",
+          "steps": [
+            "Internal funds",
+            "Debt",
+            "New equity"
+          ],
+          "connector": "→"
+        }
+      ]
+    },
+    {
+      "id": "m14-dcf",
+      "title": "M14 · Company valuation in Excel",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The M13 Canva deck introduces company DCF. The M14 DCF worksheet and company valuation exercise let you implement it. Start with operating cash flow available to all capital providers. Then move from enterprise value to common equity value."
+        },
+        {
+          "type": "heading",
+          "text": "Build the five-year DCF"
+        },
+        {
+          "type": "formula",
+          "text": "EBIT = EBITDA − D&A"
+        },
+        {
+          "type": "formula",
+          "text": "NOPAT = EBIT × (1 − operating tax rate)"
+        },
+        {
+          "type": "formula",
+          "text": "FCFF = NOPAT + D&A − CapEx − increase in operating NWC"
+        },
+        {
+          "type": "formula",
+          "text": "PV of forecast cash flow = FCFF in year t ÷ (1 + WACC)^t"
+        },
+        {
+          "type": "formula",
+          "text": "Year 6 FCFF = Year 5 FCFF × (1 + g)"
+        },
+        {
+          "type": "formula",
+          "text": "Horizon value at end of Year 5 = Year 6 FCFF ÷ (WACC − g)"
+        },
+        {
+          "type": "formula",
+          "text": "Enterprise value = PV of Year 1–5 FCFF + horizon value ÷ (1 + WACC)^5"
+        },
+        {
+          "type": "formula",
+          "text": "Common equity value = enterprise value + excess cash − debt"
+        },
+        {
+          "type": "formula",
+          "text": "Intrinsic value per share = common equity value ÷ shares outstanding"
+        },
+        {
+          "type": "text",
+          "text": "The equity bridge above matches the worksheet assumptions. In a broader valuation, adjust for other nonoperating assets and senior claims as needed. Use g below WACC, match dollar and share scales, and test WACC and g together. If you put horizon value into the Year 5 flow before using NPV, it is already included in the resulting present value."
+        },
+        {
+          "type": "heading",
+          "text": "Workbook route"
+        },
+        {
+          "type": "text",
+          "text": "In DCF Activity, B7 holds WACC, B8 holds long-run growth, and B14:F14 shows Years 1–5. Build the operating forecast, then use rows 30–38 for the horizon value, enterprise value, equity bridge, and value per share. To practice the longer workflow, open Exercise - Student in the company valuation exercise and build WACC and operating forecasts from the provided assumptions."
+        },
+        {
+          "type": "text",
+          "text": "Test yourself Why does the horizon calculation use Year 6 FCFF while the discount factor uses five years? Explain the point on the timeline at which the perpetuity is valued."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "WACC and DCF Canva deck",
+              "href": "https://canva.link/7kqtmdccz7u71jm"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Five-year DCF worksheet",
+              "href": "../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-dcf-activity.xlsx"
+            },
+            {
+              "label": "Company valuation exercise",
+              "href": "../03-FIRM-DECISIONS/M14/bus311-decisions-m14-l01-company-valuation-activity.xlsx"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Exam Tip",
+          "text": "Year 6 FCFF gives a horizon value at the end of Year 5."
+        }
+      ]
+    },
+    {
+      "id": "written-practice",
+      "title": "Cumulative practice",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Show the setup, calculate, and write one sentence interpreting each result. These questions use new practice inputs. Answer checks are on the next page."
+        },
+        {
+          "type": "item",
+          "text": "M01–M02. A company issues 4 million new shares at $15. One week later investors trade 1 million existing shares at $18. Calculate the company’s gross proceeds from each transaction. At $18 and 24 million shares outstanding, what is market capitalization?"
+        },
+        {
+          "type": "item",
+          "text": "M03. EBIT is $80 million, tax is 25%, D&A is $10 million, CapEx is $22 million, and operating NWC increases by $6 million. Calculate FCFF. What happens if the NWC increase doubles?"
+        },
+        {
+          "type": "item",
+          "text": "M04. A retailer has sales of $200 million, net income of $12 million, average assets of $100 million, and average equity of $50 million. Calculate the three DuPont factors and reconcile them to direct ROE."
+        },
+        {
+          "type": "item",
+          "text": "M05–M06. Convert an 8% nominal APR compounded quarterly to an effective annual rate. Then price a two-year $1,000 bond with a 4% annual coupon and a 6% annual YTM. State whether it trades at a premium or discount."
+        },
+        {
+          "type": "item",
+          "text": "M07. A stock paid $2.00 in dividends just now. Dividend growth is 4% and required return is 10%. Calculate today’s Gordon growth value. How would treating $2.00 as next year’s dividend change the answer?"
+        },
+        {
+          "type": "item",
+          "text": "M08. A project costs $100,000 today and returns $60,000 at each of the next two year-ends. The hurdle is 10%. Calculate NPV and PI and recommend accepting or rejecting the project."
+        },
+        {
+          "type": "item",
+          "text": "M12–M13. Rf is 4%, expected market return is 10%, and beta is 1.2. Calculate the cost of equity. If equity is 70% and debt is 30%, with 6% pretax debt cost and a 25% tax rate, calculate WACC."
+        },
+        {
+          "type": "item",
+          "text": "M14. A firm has 1 million issued shares and 100,000 treasury shares. It buys back 50,000 more shares at $20. What are the new shares outstanding, cash change, and common equity change under the cost method?"
+        },
+        {
+          "type": "item",
+          "text": "M14 DCF. Year 5 FCFF is $30 million, WACC is 9%, and perpetual growth is 3%. The PV of forecast FCFF is $110 million. With $20 million of excess cash, $65 million of debt, and 25 million shares, find horizon value, enterprise value, and implied price."
+        },
+        {
+          "type": "callout",
+          "label": "Exam Tip",
+          "text": "Set up the formula, calculate, then interpret.",
+          "steps": [
+            "Set up",
+            "Calculate",
+            "Interpret"
+          ],
+          "connector": "→"
+        }
+      ]
+    },
+    {
+      "id": "written-review",
+      "title": "Answer checks and capstone connections",
+      "blocks": [
+        {
+          "type": "item",
+          "text": "M01–M02. Gross issuer proceeds are $60 million at issuance. The secondary trade brings the issuer $0. Market capitalization is $432 million."
+        },
+        {
+          "type": "item",
+          "text": "M03. FCFF is $42 million (60 + 10 − 22 − 6). Doubling the working-capital investment reduces FCFF to $36 million."
+        },
+        {
+          "type": "item",
+          "text": "M04. Net margin is 6%, asset turnover is 2.0×, and the equity multiplier is 2.0×. DuPont ROE is 24%, which equals 12 ÷ 50."
+        },
+        {
+          "type": "item",
+          "text": "M05–M06. EAR is (1.02)^4 − 1 = 8.24%. The bond price is =-PV(6%,2,40,1000), or $963.33. The bond trades at a discount because YTM exceeds its coupon rate."
+        },
+        {
+          "type": "item",
+          "text": "M07. Next dividend is $2.08 and value is $34.67. Using $2.00 as D₁ gives $33.33, understating the value for this timing."
+        },
+        {
+          "type": "item",
+          "text": "M08. =NPV(10%,60000,60000)-100000 gives $4,132.23. PI is 1.0413. Accept based on positive NPV if the required return and forecasts are defensible."
+        },
+        {
+          "type": "item",
+          "text": "M12–M13. Cost of equity is 11.20%. After-tax debt costs 4.50%. WACC is 0.70 × 11.20% + 0.30 × 4.50% = 9.19%."
+        },
+        {
+          "type": "item",
+          "text": "M14. Outstanding shares fall to 850,000. Cash and total common equity each fall by $1 million."
+        },
+        {
+          "type": "item",
+          "text": "M14 DCF. Year 6 FCFF is $30.9 million. Horizon value is $515.00 million at Year 5. Its PV is $334.71 million. Enterprise value is $444.71 million, common equity value is $399.71 million, and value is about $15.99 per share."
+        },
+        {
+          "type": "heading",
+          "text": "Bring the methods back to your company"
+        },
+        {
+          "type": "text",
+          "text": "Follow the Dollar connects the payer, revenue history, and proposed opportunity. Compare, Evaluate, and Recommend uses matched annual peer ratios and a brief P/E check. Multiply the median peer P/E by the company’s diluted EPS to estimate the implied price. Use comparable trailing periods and usable peer multiples. The P/E check gives company valuation context. The capstone uses the peer evidence, P/E check, and independently checked challenge to support the recommendation."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Company Capstone, including student instructions and workbooks",
+              "href": "../CAPSTONE/"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Memory Trick",
+          "text": "Connect the peer evidence and P/E check to the recommendation.",
+          "steps": [
+            "Revenue",
+            "Peer evidence",
+            "Recommendation"
+          ],
+          "connector": "→"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "title": "M01 Corporate finance decisions",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "A manufacturer decides whether to build a new distribution center. Which type of decision is this?",
+          "choices": [
+            "Payout",
+            "Investment",
+            "Financing",
+            "Dividend declaration"
+          ],
+          "correct": "B",
+          "explanation": "Choosing a long-lived operating asset is an investment decision. How the center is funded is a separate financing decision."
+        },
+        {
+          "number": 2,
+          "prompt": "Which comparison best supports a value-focused decision between two projects?",
+          "choices": [
+            "First-year earnings only",
+            "The larger sales forecast regardless of cost",
+            "Expected cash flows, timing and risk",
+            "The manager’s preferred project"
+          ],
+          "correct": "C",
+          "explanation": "Value reflects how much cash a project is expected to produce, when it arrives and the uncertainty surrounding it."
+        },
+        {
+          "number": 3,
+          "prompt": "A firm owns land that could be sold but instead uses it for a new plant. What is the relevant opportunity cost?",
+          "choices": [
+            "The cash from the sale the firm gives up",
+            "Zero because the land is already owned",
+            "Only the original purchase price",
+            "The plant’s future sales"
+          ],
+          "correct": "A",
+          "explanation": "Using the land sacrifices its available sale value. Ownership does not make that alternative use free."
+        },
+        {
+          "number": 4,
+          "prompt": "Which arrangement most directly helps reduce an agency conflict?",
+          "choices": [
+            "Rewarding managers only for company size",
+            "Removing all board oversight",
+            "Ignoring shareholder returns",
+            "Linking incentives to sustainable value creation"
+          ],
+          "correct": "D",
+          "explanation": "Incentives tied to long-term value can better align managers with owners, though oversight is still needed."
+        }
+      ]
+    },
+    {
+      "title": "M02 Financial institutions markets and ethics",
+      "questions": [
+        {
+          "number": 5,
+          "prompt": "A company issues new shares to raise cash for expansion. Where does this transaction occur?",
+          "choices": [
+            "The secondary market only",
+            "The primary market",
+            "The used-equipment market",
+            "The labor market"
+          ],
+          "correct": "B",
+          "explanation": "A primary-market transaction sells newly issued securities and provides funds to the issuer."
+        },
+        {
+          "number": 6,
+          "prompt": "An investor buys existing shares from another investor on an exchange. Who normally receives the purchase proceeds?",
+          "choices": [
+            "The company that originally issued the shares",
+            "The company’s customers",
+            "The selling investor",
+            "The company’s bank"
+          ],
+          "correct": "C",
+          "explanation": "In a secondary-market trade, the selling investor receives the proceeds. The issuer does not raise new capital from that trade."
+        },
+        {
+          "number": 7,
+          "prompt": "Two firms have the same market capitalization but different debt and cash balances. What follows?",
+          "choices": [
+            "Their enterprise values must be identical",
+            "Their enterprise values may differ",
+            "Their book values must equal market values",
+            "Neither firm has financing risk"
+          ],
+          "correct": "B",
+          "explanation": "Enterprise value reflects more than equity market value, including debt and relevant cash adjustments."
+        },
+        {
+          "number": 8,
+          "prompt": "An analyst compares one firm’s annual revenue with another firm’s quarterly revenue without noting the difference. What is the main problem?",
+          "choices": [
+            "Revenue can never be compared",
+            "Quarterly revenue is always more accurate",
+            "Both figures must be cash receipts",
+            "The measurement periods are inconsistent"
+          ],
+          "correct": "D",
+          "explanation": "A meaningful comparison requires consistent time periods, definitions, currency and units. Otherwise the apparent difference may be misleading."
+        }
+      ]
+    },
+    {
+      "title": "M03 Financial statements and cash flow",
+      "questions": [
+        {
+          "number": 9,
+          "prompt": "Which statement shows a firm’s cash, inventory and debt at a particular date?",
+          "choices": [
+            "Income statement",
+            "Statement of cash flows",
+            "Balance sheet",
+            "Sales forecast"
+          ],
+          "correct": "C",
+          "explanation": "The balance sheet reports assets, liabilities and equity at a point in time."
+        },
+        {
+          "number": 10,
+          "prompt": "A company records a sale on credit but has not collected payment. Which statement is most accurate?",
+          "choices": [
+            "Revenue and cash receipts must occur together",
+            "Revenue may rise before cash is received",
+            "Cash must rise immediately",
+            "The sale can never affect net income"
+          ],
+          "correct": "B",
+          "explanation": "Accrual revenue recognition can precede collection. The firm records a receivable rather than an immediate cash receipt."
+        },
+        {
+          "number": 11,
+          "prompt": "Why is depreciation added back to net income in an indirect operating cash-flow reconciliation?",
+          "choices": [
+            "It generated a new cash receipt",
+            "It is always an investing inflow",
+            "It increases sales",
+            "It reduced income without a current-period cash payment for that expense"
+          ],
+          "correct": "D",
+          "explanation": "Depreciation reduces net income without using cash in the current period. Adding it back reverses the noncash expense in the operating cash-flow reconciliation."
+        },
+        {
+          "number": 12,
+          "prompt": "Where should an analyst look for detail about significant accounting policies and debt obligations?",
+          "choices": [
+            "The financial-statement footnotes",
+            "Only the stock-price chart",
+            "Only the company logo",
+            "Only the market-capitalization figure"
+          ],
+          "correct": "A",
+          "explanation": "Footnotes provide context and detail needed to interpret reported numbers, including accounting policies and debt terms."
+        }
+      ]
+    },
+    {
+      "title": "M04 Financial ratio analysis",
+      "questions": [
+        {
+          "number": 13,
+          "prompt": "A company has current assets of $180 and current liabilities of $90. What is its current ratio?",
+          "choices": [
+            "0.5 times",
+            "1.0 times",
+            "2.0 times",
+            "3.0 times"
+          ],
+          "correct": "C",
+          "explanation": "Current ratio = current assets ÷ current liabilities = 180 ÷ 90 = 2.0 times."
+        },
+        {
+          "number": 14,
+          "prompt": "ROE increases because a company uses more debt while operating performance is unchanged. What is the best interpretation?",
+          "choices": [
+            "The increase necessarily proves stronger operations",
+            "Financial leverage contributed to the increase",
+            "Risk must have declined",
+            "Sales must have doubled"
+          ],
+          "correct": "B",
+          "explanation": "DuPont analysis separates operating performance from leverage. More leverage can increase ROE while also increasing financial risk."
+        },
+        {
+          "number": 15,
+          "prompt": "Which ratio most directly measures how efficiently assets generate sales?",
+          "choices": [
+            "Asset turnover",
+            "Debt-to-equity",
+            "Current ratio",
+            "Dividend yield"
+          ],
+          "correct": "A",
+          "explanation": "Asset turnover compares sales with the asset base, often using average total assets."
+        },
+        {
+          "number": 16,
+          "prompt": "Why might an analyst use average equity when calculating annual ROE?",
+          "choices": [
+            "It eliminates all accounting differences",
+            "It guarantees a higher ratio",
+            "It removes debt from the firm",
+            "It better matches a year of income with capital employed during that year"
+          ],
+          "correct": "D",
+          "explanation": "Income is earned over a period, while equity is measured at dates. Average equity better represents the base supporting income throughout the period."
+        }
+      ]
+    },
+    {
+      "title": "M05 Time value of money",
+      "questions": [
+        {
+          "number": 17,
+          "prompt": "At a 10% annual discount rate, what is the present value of $110 received one year from today?",
+          "choices": [
+            "$90",
+            "$100",
+            "$110",
+            "$121"
+          ],
+          "correct": "B",
+          "explanation": "PV = FV ÷ (1 + r) = 110 ÷ 1.10 = $100."
+        },
+        {
+          "number": 18,
+          "prompt": "Holding a future cash flow and its payment date constant, what happens to its present value when the discount rate increases?",
+          "choices": [
+            "It increases",
+            "It is unchanged",
+            "It decreases",
+            "It becomes equal to the future cash flow"
+          ],
+          "correct": "C",
+          "explanation": "A higher discount rate increases the denominator in PV = FV ÷ (1 + r)ⁿ, so the same future cash flow has a lower present value."
+        },
+        {
+          "number": 19,
+          "prompt": "Which payment pattern describes an annuity due?",
+          "choices": [
+            "Equal payments at the beginning of each period",
+            "One payment at maturity only",
+            "Unequal payments at random dates",
+            "Equal payments at the end of each period"
+          ],
+          "correct": "A",
+          "explanation": "An annuity due pays at the beginning of each period. An ordinary annuity pays at the end."
+        },
+        {
+          "number": 20,
+          "prompt": "Before adding the values of cash flows occurring at different dates, what should an analyst do?",
+          "choices": [
+            "Ignore the dates",
+            "Use the largest interest rate available",
+            "Treat every amount as a current balance",
+            "Move the cash flows to a common valuation date"
+          ],
+          "correct": "D",
+          "explanation": "Cash flows at different dates are not directly comparable. Compounding or discounting puts them at a common date."
+        }
+      ]
+    },
+    {
+      "title": "M06 Bonds interest rates and yields",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "Required yields rise for an existing fixed-rate bond with unchanged promised payments. What generally happens to its price?",
+          "choices": [
+            "It rises",
+            "It falls",
+            "It must stay at par",
+            "Its coupon payment automatically rises"
+          ],
+          "correct": "B",
+          "explanation": "A higher required yield discounts the same promised cash flows more heavily, lowering the bond’s price."
+        },
+        {
+          "number": 22,
+          "prompt": "A bond has a 7% coupon rate while its required yield is 5%. Assuming a standard bond, how should it trade?",
+          "choices": [
+            "At a premium to par",
+            "At a discount to par",
+            "At zero",
+            "Always exactly at par"
+          ],
+          "correct": "A",
+          "explanation": "The bond’s coupon is attractive relative to the required yield, so investors generally pay more than par."
+        },
+        {
+          "number": 23,
+          "prompt": "A $1,000 face-value bond has a 6% annual coupon rate and pays once a year. What is the annual coupon payment?",
+          "choices": [
+            "$6",
+            "$16.67",
+            "$60",
+            "$600"
+          ],
+          "correct": "C",
+          "explanation": "Annual coupon = face value × coupon rate = $1,000 × 0.06 = $60."
+        },
+        {
+          "number": 24,
+          "prompt": "What does a widening corporate credit spread most directly suggest, other things equal?",
+          "choices": [
+            "The coupon rate on every existing bond has changed",
+            "All interest-rate risk has disappeared",
+            "The issuer has no repayment obligations",
+            "Investors require more compensation for credit and related risks"
+          ],
+          "correct": "D",
+          "explanation": "A wider spread means investors demand a larger yield premium over the reference yield. It is not automatically a change in the existing bond’s coupon."
+        }
+      ]
+    },
+    {
+      "title": "M07 Equity valuation and going public",
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "Which investors hold the residual claim after more senior claims are satisfied?",
+          "choices": [
+            "Common shareholders",
+            "Secured lenders",
+            "Bondholders",
+            "Trade creditors"
+          ],
+          "correct": "A",
+          "explanation": "Common shareholders receive the residual value after contractual and other senior claims are met."
+        },
+        {
+          "number": 26,
+          "prompt": "For the constant-growth dividend model to produce a meaningful positive value, which condition is required?",
+          "choices": [
+            "Growth exceeds required return forever",
+            "Growth equals required return",
+            "Required return exceeds perpetual dividend growth",
+            "Dividends must be zero"
+          ],
+          "correct": "C",
+          "explanation": "The constant-growth model uses price = next dividend ÷ (required return − perpetual growth). With a positive next dividend, the required return must exceed the perpetual growth rate."
+        },
+        {
+          "number": 27,
+          "prompt": "A firm issues new shares and uses the cash to retire debt. Which effect is most direct?",
+          "choices": [
+            "Total shares necessarily decrease",
+            "Debt falls and the equity base increases",
+            "Every shareholder’s ownership percentage rises",
+            "All operating risk disappears"
+          ],
+          "correct": "B",
+          "explanation": "New equity provides cash that can pay down debt. Existing shareholders may own a smaller percentage even as the financing mix becomes less debt-heavy."
+        },
+        {
+          "number": 28,
+          "prompt": "An IPO’s first-day trading price exceeds its offering price. Which statement best distinguishes the two prices?",
+          "choices": [
+            "The issuer automatically receives the first-day price for all offered shares",
+            "The prices must be identical",
+            "The offering price is an accounting book value",
+            "The offering price sets the initial sale terms; secondary trading then reflects market demand"
+          ],
+          "correct": "D",
+          "explanation": "The initial offering and subsequent secondary-market trades are different transactions. A higher trading price does not automatically increase the issuer’s initial proceeds."
+        }
+      ]
+    },
+    {
+      "title": "M08 Capital budgeting",
+      "questions": [
+        {
+          "number": 29,
+          "prompt": "Which cost should generally be excluded from a new project decision?",
+          "choices": [
+            "Revenue lost from another product because of the project",
+            "A recoverable working-capital investment",
+            "A research expense paid last year that cannot be recovered",
+            "The value of an alternative use of a company asset"
+          ],
+          "correct": "C",
+          "explanation": "An unrecoverable past research cost is sunk and is not changed by accepting or rejecting the new project."
+        },
+        {
+          "number": 30,
+          "prompt": "A project has a positive NPV at the appropriate required return. What does this indicate?",
+          "choices": [
+            "It is expected to add value",
+            "It has no risk",
+            "It pays back immediately",
+            "Its accounting income is positive in every year"
+          ],
+          "correct": "A",
+          "explanation": "Positive NPV means discounted expected benefits exceed costs at the required return. It is not a guarantee or a statement that risk is zero."
+        },
+        {
+          "number": 31,
+          "prompt": "What is a key limitation of simple payback?",
+          "choices": [
+            "It uses every cash flow forever",
+            "It always equals NPV",
+            "It requires market-value weights",
+            "It ignores cash flows after the payback point and the time value of money"
+          ],
+          "correct": "D",
+          "explanation": "Simple payback emphasizes recovery speed but omits later cash flows and does not discount them."
+        },
+        {
+          "number": 32,
+          "prompt": "An analyst tests a recession case with lower sales, weaker margins and slower collections together. What is this?",
+          "choices": [
+            "A single-variable sensitivity test",
+            "Scenario analysis",
+            "A sunk-cost calculation",
+            "A dividend declaration"
+          ],
+          "correct": "B",
+          "explanation": "Scenario analysis combines related assumptions into a coherent case, unlike changing just one input at a time."
+        }
+      ]
+    },
+    {
+      "title": "M12 Risk return and CAPM",
+      "questions": [
+        {
+          "number": 33,
+          "prompt": "A share bought for $50 pays a $2 dividend and is sold for $53. What is its holding-period return?",
+          "choices": [
+            "4%",
+            "6%",
+            "10%",
+            "12%"
+          ],
+          "correct": "C",
+          "explanation": "HPR = (ending price − beginning price + dividend) ÷ beginning price = (53 − 50 + 2) ÷ 50 = 10%."
+        },
+        {
+          "number": 34,
+          "prompt": "Which risk is most directly reduced by holding a well-diversified portfolio?",
+          "choices": [
+            "Firm-specific risk",
+            "All economy-wide risk",
+            "The risk-free rate",
+            "All market-price changes"
+          ],
+          "correct": "A",
+          "explanation": "Diversification offsets some company-specific outcomes. Systematic risks affect many holdings and cannot generally be diversified away."
+        },
+        {
+          "number": 35,
+          "prompt": "What does beta primarily measure?",
+          "choices": [
+            "The stock’s total dollar profit",
+            "The firm’s dividend rate",
+            "Every source of return volatility",
+            "Sensitivity to movements in the market"
+          ],
+          "correct": "D",
+          "explanation": "Beta measures a stock’s sensitivity to market returns. Standard deviation measures its total standalone volatility."
+        },
+        {
+          "number": 36,
+          "prompt": "A portfolio invests 50% in a stock with beta 0.8 and 50% in a stock with beta 1.2. What is portfolio beta?",
+          "choices": [
+            "0.4",
+            "1.0",
+            "1.6",
+            "2.0"
+          ],
+          "correct": "B",
+          "explanation": "Portfolio beta = 0.50 × 0.8 + 0.50 × 1.2 = 0.4 + 0.6 = 1.0."
+        }
+      ]
+    },
+    {
+      "title": "M13 Weighted average cost of capital",
+      "questions": [
+        {
+          "number": 37,
+          "prompt": "Which weights are generally appropriate when estimating a market-based WACC?",
+          "choices": [
+            "Only historical book values",
+            "Only the number of securities issued",
+            "Market values of the financing sources",
+            "Equal weights regardless of financing mix"
+          ],
+          "correct": "C",
+          "explanation": "Market-value weights reflect the current values of the capital provided by investors."
+        },
+        {
+          "number": 38,
+          "prompt": "A firm’s pretax cost of debt is 8% and its tax rate is 25%. Assuming the interest tax deduction applies, what is the after-tax cost of debt?",
+          "choices": [
+            "2%",
+            "6%",
+            "8%",
+            "10%"
+          ],
+          "correct": "B",
+          "explanation": "After-tax debt cost = rd × (1 − T) = 8% × 0.75 = 6%."
+        },
+        {
+          "number": 39,
+          "prompt": "A company evaluates a project much riskier than its existing business. What is the best treatment of the discount rate?",
+          "choices": [
+            "Use a rate appropriate to the project’s risk",
+            "Always use zero",
+            "Use the existing WACC without considering risk differences",
+            "Use last year’s dividend yield only"
+          ],
+          "correct": "A",
+          "explanation": "Required return should match project risk. Company WACC is a useful benchmark only when the project has comparable risk and financing assumptions."
+        },
+        {
+          "number": 40,
+          "prompt": "Why should the cost of debt in WACC reflect current borrowing conditions rather than only an old bond’s coupon?",
+          "choices": [
+            "Coupons never require payment",
+            "Tax rates always equal coupon rates",
+            "Market conditions do not affect financing",
+            "Investors’ current required return is the relevant opportunity cost"
+          ],
+          "correct": "D",
+          "explanation": "A historical coupon reflects terms set earlier. Current required yields better measure the opportunity cost of debt capital today."
+        }
+      ]
+    },
+    {
+      "title": "M14 Capital structure and payout decisions",
+      "questions": [
+        {
+          "number": 41,
+          "prompt": "What is a central tradeoff when a company adds debt?",
+          "choices": [
+            "Possible tax benefits versus greater fixed-payment and distress risk",
+            "Guaranteed profit versus no cost",
+            "Lower obligations in every state of the economy",
+            "Elimination of all operating risk"
+          ],
+          "correct": "A",
+          "explanation": "Debt may create an interest tax benefit, but it also increases contractual obligations and can make weak operating outcomes more damaging."
+        },
+        {
+          "number": 42,
+          "prompt": "Why test interest coverage in a downside scenario before borrowing more?",
+          "choices": [
+            "To prove stock prices cannot fall",
+            "To eliminate taxes",
+            "To assess whether weaker earnings could strain debt-service capacity",
+            "To make accounting earnings equal cash automatically"
+          ],
+          "correct": "C",
+          "explanation": "Stress testing shows how weaker operating results could reduce the cushion available to meet interest obligations."
+        },
+        {
+          "number": 43,
+          "prompt": "New shares are sold to outside investors while an existing owner buys none. What generally happens to that owner’s percentage ownership?",
+          "choices": [
+            "It always increases",
+            "It decreases",
+            "It cannot change",
+            "It becomes exactly zero"
+          ],
+          "correct": "B",
+          "explanation": "With more shares outstanding and the owner’s share count unchanged, the owner holds a smaller percentage of the firm."
+        },
+        {
+          "number": 44,
+          "prompt": "A buyback raises EPS because fewer shares remain outstanding. What can be concluded from EPS alone?",
+          "choices": [
+            "The buyback necessarily created value",
+            "The firm’s operating cash flow necessarily increased",
+            "Its risk necessarily fell",
+            "Not enough to determine whether the buyback created value"
+          ],
+          "correct": "D",
+          "explanation": "A smaller share count can mechanically increase EPS. Value also depends on the repurchase price, financing, opportunity costs and underlying cash flows."
+        }
+      ]
+    },
+    {
+      "title": "Mixed cumulative practice",
+      "questions": [
+        {
+          "number": 45,
+          "prompt": "The risk-free rate is 3%, market risk premium is 5%, and beta is 1.2. What required return does CAPM imply?",
+          "choices": [
+            "9%",
+            "6%",
+            "8%",
+            "12%"
+          ],
+          "correct": "A",
+          "explanation": "M12: Required return = risk-free rate + beta × market risk premium = 3% + 1.2 × 5% = 9%."
+        },
+        {
+          "number": 46,
+          "prompt": "A company’s operating working-capital investment increases, with other cash-flow components unchanged. What is the immediate effect on free cash flow?",
+          "choices": [
+            "It increases because all assets are cash",
+            "It decreases because more cash is tied up in operations",
+            "It is unchanged under all circumstances",
+            "It becomes equal to net income"
+          ],
+          "correct": "B",
+          "explanation": "M03: An increase in operating working capital is generally a use of cash and is subtracted when calculating free cash flow."
+        },
+        {
+          "number": 47,
+          "prompt": "An analyst uses a peer P/E multiple of 15 and expected EPS of $4. What price estimate follows?",
+          "choices": [
+            "$3.75",
+            "$60",
+            " $19",
+            "$150"
+          ],
+          "correct": "B",
+          "explanation": "M07: Estimated price = comparable P/E × EPS = 15 × $4 = $60. The estimate depends on how comparable the peer firms and earnings measure are."
+        },
+        {
+          "number": 48,
+          "prompt": "Why might a corporation’s board review a manager’s proposed acquisition closely?",
+          "choices": [
+            "Managers and shareholders can have different incentives",
+            "Every acquisition must be profitable",
+            "Board review replaces all market competition",
+            "Debt holders have no financial interest in the firm"
+          ],
+          "correct": "A",
+          "explanation": "M01: Board oversight can help address agency conflicts and ensure decisions are evaluated for the firm’s owners rather than managers’ personal goals."
+        },
+        {
+          "number": 49,
+          "prompt": "A firm is financed with 60% equity costing 10% and 40% debt costing 5% after tax. What is WACC?",
+          "choices": [
+            "5.0%",
+            "6.0%",
+            "8.0%",
+            "15.0%"
+          ],
+          "correct": "C",
+          "explanation": "M13: WACC = 0.60 × 10% + 0.40 × 5% = 6% + 2% = 8%. The debt cost is already after tax, so it should not be tax-adjusted again."
+        },
+        {
+          "number": 50,
+          "prompt": "Two otherwise identical cash-flow streams pay the same amounts, but one pays at the beginning rather than the end of each period. At a positive rate, which has the higher present value?",
+          "choices": [
+            "The beginning-of-period stream",
+            "The end-of-period stream",
+            "They must be equal",
+            "Neither can be valued"
+          ],
+          "correct": "A",
+          "explanation": "M05: Receiving the same cash earlier raises its present value. An annuity due is therefore worth more than the corresponding ordinary annuity at a positive rate."
+        },
+        {
+          "number": 51,
+          "prompt": "A company has issued 1,000 shares and holds 100 as treasury stock. How many shares are outstanding?",
+          "choices": [
+            "1,100",
+            "900",
+            "1,000",
+            "100"
+          ],
+          "correct": "B",
+          "explanation": "M14: Outstanding shares = issued shares − treasury shares = 1,000 − 100 = 900. Treasury shares are held by the company rather than outside shareholders."
+        },
+        {
+          "number": 52,
+          "prompt": "A firm needs short-term funding for a seasonal cash gap. Which market category most closely fits that need?",
+          "choices": [
+            "The market for perpetual equity only",
+            "The market for real estate only",
+            "The money market",
+            "The market for 30-year bonds only"
+          ],
+          "correct": "C",
+          "explanation": "M02: Money markets generally support short-term borrowing and lending, while capital markets support longer-term funding."
+        },
+        {
+          "number": 53,
+          "prompt": "A project costs $90 today and has expected future cash flows with a present value of $105 at the required return. What is its NPV?",
+          "choices": [
+            "−$15",
+            "$90",
+            "$105",
+            "$15"
+          ],
+          "correct": "D",
+          "explanation": "M08: NPV = present value of future cash flows − initial cost = $105 − $90 = $15. The positive result indicates expected value added at the chosen required return."
+        },
+        {
+          "number": 54,
+          "prompt": "Two retailers have similar profit margins, but one produces more sales per dollar of assets. Which DuPont component best explains the difference?",
+          "choices": [
+            "The tax rate only",
+            "The number of shares only",
+            "Dividend payout",
+            "Asset turnover"
+          ],
+          "correct": "D",
+          "explanation": "M04: Asset turnover measures sales relative to the assets used to generate them. It captures this efficiency difference."
+        },
+        {
+          "number": 55,
+          "prompt": "Two bonds have similar credit quality, but one has a longer duration. Which is generally more sensitive to a small change in market yields?",
+          "choices": [
+            "The shorter-duration bond",
+            "Both must have zero sensitivity",
+            "The longer-duration bond",
+            "Duration does not relate to price sensitivity"
+          ],
+          "correct": "C",
+          "explanation": "M06: Duration summarizes interest-rate sensitivity. Other things equal, longer duration implies a larger percentage price response to a small yield change."
+        }
+      ]
+    }
+  ]
+}
