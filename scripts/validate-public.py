@@ -475,10 +475,11 @@ def site_hub_checks(course_map, term, errors):
             errors.append(f"Invalid releaseState for {item.get('lessonId')}: {item.get('releaseState')}")
         if not item.get("week") or not item.get("dateLabel"):
             errors.append(f"Incomplete term schedule row: {item.get('lessonId')}")
-    current_schedule = next((item for item in term.get("schedule", []) if item.get("lessonId") == current_lesson_id), None)
-    if current_schedule and current_schedule.get("releaseState") != "Available":
-        errors.append("Term current lesson must be Available.")
     available_lesson_ids = [item.get("lessonId") for item in term.get("schedule", []) if item.get("releaseState") == "Available"]
+    if available_lesson_ids and current_lesson_id not in available_lesson_ids:
+        errors.append("Term current lesson must be Available when lessons are open.")
+    if not available_lesson_ids:
+        current_lesson_id = None
 
     index_path = ROOT / "index.html"
     index_text = index_path.read_text(encoding="utf-8") if index_path.exists() else ""
@@ -526,8 +527,9 @@ def site_hub_checks(course_map, term, errors):
     lesson_count = len(course_map["lessons"])
     if index_text.count("data-lesson-card") != lesson_count:
         errors.append("Generated homepage must show every lesson exactly once in the three full course-unit card groups.")
-    if index_text.count('data-current="true"') != 1:
-        errors.append("Generated homepage must mark exactly one current lesson card.")
+    expected_current = 1 if available_lesson_ids else 0
+    if index_text.count('data-current="true"') != expected_current:
+        errors.append(f"Generated homepage must mark {expected_current} current lesson cards.")
     locked_card_count = len(re.findall(r'<article class="[^"]*\blesson-card\b[^"]*\blocked-card\b', index_text))
     if locked_card_count != lesson_count - len(available_lesson_ids):
         errors.append("Generated homepage locked cards must match the term release states.")
@@ -602,6 +604,12 @@ def site_hub_checks(course_map, term, errors):
         lesson_text = lesson_page.read_text(encoding="utf-8") if lesson_page.exists() else ""
         if not lesson_page.exists():
             errors.append(f"Missing generated lesson page: {lesson_page.relative_to(ROOT)}")
+            continue
+        if lesson["id"] not in available_lesson_ids:
+            if "data-lesson-locked" not in lesson_text or lesson["title"] not in unescape(lesson_text):
+                errors.append(f"Missing locked lesson notice: {lesson_page.relative_to(ROOT)}")
+            if re.findall(r'<a\b[^>]*href="([^"]+)"', lesson_text) != ["../../#course-units"] or "Pre-class briefing" in lesson_text:
+                errors.append(f"Locked lesson exposes content or links: {lesson_page.relative_to(ROOT)}")
             continue
         for marker in (lesson["title"], lesson["deliverable"], "Pre-class briefing"):
             if marker not in lesson_text:

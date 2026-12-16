@@ -1,14 +1,17 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
-function renderBlock(block, esc) {
+function renderBlock(block, esc, lockedHrefs) {
   switch (block.type) {
     case 'heading':
       return `<h3>${esc(block.text)}</h3>`;
     case 'formula':
       return `<p class="prep-formula"><code>${esc(block.text)}</code></p>`;
-    case 'links':
-      return `<ul class="prep-materials" aria-label="Class materials">${block.items.map(({ label, href }) => `<li><a href="${esc(href)}">${esc(label)}</a></li>`).join('')}</ul>`;
+    case 'links': {
+      const links = block.items.filter(({ href }) => !lockedHrefs.has(href));
+      if (!links.length) return '';
+      return `<ul class="prep-materials" aria-label="Class materials">${links.map(({ label, href }) => `<li><a href="${esc(href)}">${esc(label)}</a></li>`).join('')}</ul>`;
+    }
     case 'callout':
       return `<aside class="prep-tip"><strong>${esc(block.label)}</strong><p>${esc(block.text)}</p>${block.steps ? `<p class="prep-flow">${block.steps.map((step) => `<span>${esc(step)}</span>`).join(`<b aria-hidden="true">${esc(block.connector)}</b>`)}</p>` : ''}</aside>`;
     default: {
@@ -29,7 +32,7 @@ function questionMarkup(question, esc) {
 </article>`;
 }
 
-export async function buildStudyPrep({ root, prep, term, esc, siteAssetVersion }) {
+export async function buildStudyPrep({ root, prep, term, esc, siteAssetVersion, lockedHrefs }) {
   const { notes, practice } = JSON.parse(await fs.readFile(path.join(root, prep.source), 'utf8'));
   const questions = practice.flatMap(({ questions }) => questions);
   for (const [i, question] of questions.entries()) {
@@ -37,7 +40,7 @@ export async function buildStudyPrep({ root, prep, term, esc, siteAssetVersion }
       throw new Error(`Invalid study practice question at position ${i + 1}`);
     }
   }
-  const noteSections = notes.map(({ id, title, blocks }) => `<details class="prep-panel" id="${esc(id)}"><summary>${esc(title)}</summary><div class="prep-note-body">${blocks.map((block) => renderBlock(block, esc)).join('\n')}</div></details>`).join('\n');
+  const noteSections = notes.map(({ id, title, blocks }) => `<details class="prep-panel" id="${esc(id)}"><summary>${esc(title)}</summary><div class="prep-note-body">${blocks.map((block) => renderBlock(block, esc, lockedHrefs)).filter(Boolean).join('\n')}</div></details>`).join('\n');
   const practiceSections = practice.map(({ title, questions }, i) => `<details class="prep-panel prep-topic"${i === 0 ? ' open' : ''}><summary><span>${esc(title)}</span><small>${questions.length} questions</small></summary><div class="prep-question-list">${questions.map((question) => questionMarkup(question, esc)).join('\n')}</div></details>`).join('\n');
   const page = `<!doctype html>
 <html lang="en">

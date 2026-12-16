@@ -13,7 +13,9 @@ const schedule = new Map(term.schedule.map((item) => [item.lessonId, item]));
 const outcomes = new Map(courseMap.learningOutcomes.map((item) => [item.id, item.text]));
 const tracks = [...courseMap.tracks].sort((a, b) => a.displayOrder - b.displayOrder);
 const lessons = [...courseMap.lessons].sort((a, b) => a.displayOrder - b.displayOrder);
-const current = lessons.find((lesson) => lesson.id === term.currentLessonId) || lessons[0];
+// Keep the term's selection for Mission Control, but only highlight a released lesson.
+const isReleased = (lesson) => schedule.get(lesson.id)?.releaseState === 'Available';
+const current = lessons.find((lesson) => lesson.id === term.currentLessonId && isReleased(lesson));
 const siteAssetVersion = '20260811a';
 const studyPrep = courseMap.studyPrep?.termId === term.id ? courseMap.studyPrep : null;
 
@@ -119,9 +121,9 @@ function materialLink(material, lesson, fromLessonPage = false) {
 }
 
 function lessonCard(lesson) {
-  const termInfo = schedule.get(lesson.id) || { week: '—', dateLabel: 'Schedule in Canvas', releaseState: 'Available' };
-  const isCurrent = lesson.id === current.id;
-  const isAvailable = termInfo.releaseState === 'Available';
+  const termInfo = schedule.get(lesson.id);
+  const isCurrent = lesson.id === current?.id;
+  const isAvailable = isReleased(lesson);
   const showLessonLink = isAvailable && lesson.cardDisplay?.showLessonLink !== false;
   const showSchedule = lesson.cardDisplay?.showSchedule === true;
   const cardMaterialButton = isAvailable
@@ -195,7 +197,7 @@ const capstoneSnapshotHome = `<article class="capstone-snapshot" id="company-cap
 </article>`;
 
 const courseUnitsHome = `<section class="course-units-section" id="course-units" aria-labelledby="course-units-title">
-  <div class="section-heading"><div><p class="section-kicker">Three course units · eleven lessons</p><h2 id="course-units-title">Build from evidence to a finance decision</h2></div><p>Scan the full course pathway now. The current lesson is highlighted and actionable; later lessons stay visible but locked until release.</p></div>
+  <div class="section-heading"><div><p class="section-kicker">Three course units · eleven lessons</p><h2 id="course-units-title">Build from evidence to a finance decision</h2></div><p>${current ? 'Scan the full course pathway now. The current lesson is highlighted and actionable; later lessons stay visible but locked until release.' : 'All lessons are locked. You can still preview each topic below.'}</p></div>
   <div class="course-unit-stack">${tracks.map(trackSection).join('')}</div>
 </section>`;
 
@@ -238,6 +240,20 @@ await fs.writeFile(path.join(root, 'index.html'), homeHtml);
 for (const [index, lesson] of lessons.entries()) {
   const termInfo = schedule.get(lesson.id);
   const track = tracks.find((item) => item.id === lesson.track);
+  const destination = path.join(root, lessonDirectory(lesson), 'index.html');
+  if (!isReleased(lesson)) {
+    const lockedHtml = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(courseMap.course.code)} · ${esc(lesson.displayModule)} · Locked</title>
+<link rel="stylesheet" href="../../assets/index.css?v=${siteAssetVersion}"></head>
+<body class="lesson-page"><main class="lesson-shell"><section class="lesson-resources" data-lesson-locked>
+<p class="section-kicker">${esc(courseMap.course.code)} · ${esc(lesson.displayModule)}</p>
+<h1>${esc(lesson.title)}</h1><p>This lesson is locked.</p>
+<a class="primary-action" href="../../#course-units">Return to course units</a>
+</section></main></body></html>`;
+    await fs.writeFile(destination, lockedHtml);
+    continue;
+  }
   const readingSource = await fs.readFile(path.join(root, lesson.readingPath), 'utf8');
   const readingHtml = renderMarkdown(readingSource);
   const previous = lessons[index - 1];
@@ -254,12 +270,19 @@ for (const [index, lesson] of lessons.entries()) {
 <div class="lesson-content-grid"><article class="reading-content"><p class="section-kicker">Pre-class briefing</p>${readingHtml}</article><aside class="outcome-panel"><h2>Learning outcomes</h2><ul>${lessonOutcomes}</ul><p><strong>Case:</strong> ${esc(lesson.caseStudy)}</p><p><strong>Skills:</strong> ${lesson.skillFocus.map(esc).join(' · ')}</p></aside></div>
 <nav class="lesson-pagination" aria-label="Lesson sequence">${previous ? `<a href="../../${esc(lessonHref(previous))}"><span>Previous lesson</span><strong>${esc(previous.displayModule)} · ${esc(previous.title)}</strong></a>` : '<span></span>'}${next ? `<a class="next" href="../../${esc(lessonHref(next))}"><span>Next lesson</span><strong>${esc(next.displayModule)} · ${esc(next.title)}</strong></a>` : '<a class="next" href="../../"><span>Course complete</span><strong>Return to the course pathway</strong></a>'}</nav></main>
 <footer><strong>${esc(courseMap.course.code)} · ${esc(lesson.displayModule)}</strong><a href="../../">${esc(courseMap.course.code)} course home</a><span>Canvas is the authority for submission instructions and due dates</span></footer></body></html>`;
-  const destination = path.join(root, lessonDirectory(lesson), 'index.html');
   await fs.writeFile(destination, lessonHtml);
 }
 
 console.log(`Built index.html and ${lessons.length} lesson pages for ${term.label}.`);
 
 if (studyPrep) {
-  await buildStudyPrep({ root, prep: studyPrep, term, esc, siteAssetVersion });
+  const lockedHrefs = new Set();
+  for (const lesson of lessons.filter((item) => !isReleased(item))) {
+    for (const material of lesson.materials) {
+      if (material.path) lockedHrefs.add(path.relative(studyPrep.path, material.path));
+      if (material.linkUrl) lockedHrefs.add(material.linkUrl);
+      if (material.url) lockedHrefs.add(material.url);
+    }
+  }
+  await buildStudyPrep({ root, prep: studyPrep, term, esc, siteAssetVersion, lockedHrefs });
 }

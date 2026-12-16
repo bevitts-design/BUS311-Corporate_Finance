@@ -57,67 +57,67 @@
     {
       "dateLabel" : "September 2",
       "lessonId" : "intro-m01-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 1
     },
     {
       "dateLabel" : "September 9",
       "lessonId" : "intro-m02-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 2
     },
     {
       "dateLabel" : "September 14–16",
       "lessonId" : "intro-m03-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 3
     },
     {
       "dateLabel" : "September 21–23",
       "lessonId" : "intro-m04-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 4
     },
     {
       "dateLabel" : "October 7",
       "lessonId" : "valuation-m01-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 6
     },
     {
       "dateLabel" : "October 14–19",
       "lessonId" : "valuation-m02-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 7
     },
     {
       "dateLabel" : "October 26–28",
       "lessonId" : "valuation-m03-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 9
     },
     {
       "dateLabel" : "November 2",
       "lessonId" : "valuation-m04-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 10
     },
     {
       "dateLabel" : "November 11",
       "lessonId" : "decisions-m01-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 11
     },
     {
       "dateLabel" : "November 16",
       "lessonId" : "decisions-m02-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 12
     },
     {
       "dateLabel" : "November 16–18",
       "lessonId" : "decisions-m03-l01",
-      "releaseState" : "Available",
+      "releaseState" : "Locked",
       "week" : 12
     }
   ],
