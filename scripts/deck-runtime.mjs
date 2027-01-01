@@ -1,4 +1,4 @@
-export function deckRuntime() {
+export function deckRuntime({ presenter = true } = {}) {
   return `(function(){
     if(customElements.get('deck-stage'))return;
     class DeckStage extends HTMLElement{
@@ -9,7 +9,7 @@ export function deckRuntime() {
         const H=parseInt(this.getAttribute('height')||1080,10);
         this._slides=[...this.querySelectorAll('.slide')];
         this._idx=0;
-        try{this._notes=JSON.parse(document.getElementById('speaker-notes')?.textContent||'[]')}catch(error){this._notes=[]}
+${presenter ? `        try{this._notes=JSON.parse(document.getElementById('speaker-notes')?.textContent||'[]')}catch(error){this._notes=[]}` : ''}
 
         const stage=document.createElement('div');
         stage.style.cssText='position:absolute;transform-origin:top left;width:'+W+'px;height:'+H+'px;';
@@ -49,11 +49,11 @@ export function deckRuntime() {
         this._next=makeButton('Next slide','&#8594;',92,()=>this._go(this._idx+1));
         this._fullscreen=makeButton('Enter fullscreen','&#x26F6;',28,()=>this._toggleFullscreen());
 
-        const notes=document.createElement('div');
+${presenter ? `        const notes=document.createElement('div');
         notes.style.cssText='position:fixed;bottom:88px;left:50%;transform:translateX(-50%);max-width:1100px;width:90%;background:rgba(10,10,20,.96);color:var(--white);font:400 24px/1.5 var(--font-body);padding:18px 22px;border-radius:10px;display:none;z-index:9998';
         notes.setAttribute('role','note');
         document.body.appendChild(notes);
-        this._notesEl=notes;
+        this._notesEl=notes;` : ''}
 
         document.addEventListener('keydown',event=>{
           const interactiveTarget=event.target instanceof HTMLElement
@@ -63,7 +63,7 @@ export function deckRuntime() {
           if(['ArrowLeft','ArrowUp','PageUp'].includes(event.key)){event.preventDefault();this._go(this._idx-1)}
           if(event.key==='Home'){event.preventDefault();this._go(0)}
           if(event.key==='End'){event.preventDefault();this._go(this._slides.length-1)}
-          if(event.key==='n'||event.key==='N')this._toggleNotes();
+${presenter ? `          if(event.key==='n'||event.key==='N')this._toggleNotes();` : ''}
           if(event.key==='f'||event.key==='F')this._toggleFullscreen();
         });
         this.addEventListener('click',event=>{
@@ -106,18 +106,18 @@ export function deckRuntime() {
         this._next.disabled=index===this._slides.length-1;
         this._previous.style.opacity=index===0?'.42':'1';
         this._next.style.opacity=index===this._slides.length-1?'.42':'1';
-        if(this._notesEl.style.display==='block')this._notesEl.textContent=this._notes[index]||'No speaker note for this slide.';
+${presenter ? `        if(this._notesEl.style.display==='block')this._notesEl.textContent=this._notes[index]||'No speaker note for this slide.';` : ''}
         if(updateHash){
           const hash='#slide-'+(index+1);
           if(location.hash!==hash)history.replaceState(null,'',hash);
         }
         this.dispatchEvent(new CustomEvent('slideIndexChanged',{detail:{index,slide:index+1}}));
       }
-      _toggleNotes(){
+${presenter ? `      _toggleNotes(){
         const opening=this._notesEl.style.display!=='block';
         this._notesEl.style.display=opening?'block':'none';
         if(opening)this._notesEl.textContent=this._notes[this._idx]||'No speaker note for this slide.';
-      }
+      }` : ''}
       async _toggleFullscreen(){
         try{
           if(!document.fullscreenElement)await document.documentElement.requestFullscreen();

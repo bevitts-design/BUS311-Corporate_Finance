@@ -7,6 +7,10 @@
     "textbookAlignment": "Brealey, Myers & Marcus \u2014 Fundamentals of Corporate Finance, 11e",
     "classMinutes": 75,
     "dataPlatform": "FactSet required",
+    "officeHours": {
+      "label": "Office Hours · Spring 2027",
+      "path": "office-hours.html"
+    },
     "requiredTools": [
       "Excel",
       "FactSet",

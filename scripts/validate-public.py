@@ -152,16 +152,6 @@ def deck_checks(path, errors):
                 ))
             )
             or (
-                is_approved_ratio_analysis
-                and text.count('role="img"') >= 14
-                and all(marker in text for marker in (
-                    'class="family-map"',
-                    'class="excel-sheet"',
-                    'class="peer-matrix"',
-                    'class="dupont-lab"',
-                ))
-            )
-            or (
                 is_approved_bonds
                 and text.count("role='img'") >= 18
                 and all(marker in text for marker in (
@@ -224,12 +214,6 @@ def deck_checks(path, errors):
                 and "The 9.6% valuation rate is not the offer’s implied loan APR." in text
             )
             or (
-                is_approved_ratio_analysis
-                and 'class="trust-checks"' in text
-                and "Trace inputs to Class Practice: B7, B13, B14." in text
-                and "40% matches our definition: net income ÷ average equity." in text
-            )
-            or (
                 is_approved_bonds
                 and "class='evidence-pipeline'" in text
                 and "Record the field, definition, period, units, currency, supplier, and retrieval date." in text
@@ -269,12 +253,6 @@ def deck_checks(path, errors):
                 and "=FV(C9,D9,E9,F9,G9)" in text
                 and "=RATE(B11,B9,B8,B10,B12)" in text
                 and 'class="tvm-excel"' in text
-            )
-            or (
-                is_approved_ratio_analysis
-                and '=B7/AVERAGE(B13:B14)' in text
-                and 'class="excel-sheet"' in text
-                and '40.0%' in text
             )
             or (
                 is_approved_bonds
@@ -384,14 +362,6 @@ def deck_checks(path, errors):
                 and "project cash-flow evaluation follows in Chapter 8." in text
             )
             or (
-                is_approved_ratio_analysis
-                and 'data-interactive="exit"' in text
-                and 'class="recommendation-chain"' in text
-                and "A two-sentence CFO brief + one follow-up data request" in text
-                and "Does higher ROE prove better operations?" in text
-                and "Value cash flows that arrive at different times." in text
-            )
-            or (
                 is_approved_bonds
                 and "data-choice-group='cfo-choice'" in text
                 and "Resize first. Then stage a mixed-use plan." in text
@@ -421,6 +391,23 @@ def deck_checks(path, errors):
         ),
         "practical file size": path.stat().st_size < 5_000_000,
     }
+    # M04 is the student edition of the Canva master.
+    if is_approved_ratio_analysis:
+        checks.pop("speaker-note parity")
+        checks.pop("speaker notes")
+        checks["M04 student content"] = slide_count == 28 and not re.search(
+            r'speaker-notes|_toggleNotes|data-correct|instructor only|data-source-slides="(?:9|10|28|3[2-9])"', text, re.I)
+        checks["FactSet public mockup"] = all(domain in text for domain in (
+            "investor.redditinc.com", "investor.figma.com", "investors.coreweave.com"
+        )) and "PRIVATE CAPTURE" not in text
+        checks["Excel model slide"] = all(marker in text for marker in (
+            "CLASS PRACTICE", "STUDENT CALCULATIONS", "DUPONT &amp; DRIVER", "RATIO DASHBOARD",
+            'data-interactive="denominator"', "bus311-intro-m04-l01-starter.xlsx"
+        ))
+        checks["decision slide"] = all(marker in text for marker in (
+            'data-interactive="exit"', 'data-interactive="conflict"', "two sentences and one data request",
+            "Peer gap", "Explanations", "Evidence"
+        ))
     # M03 uses a supplied-data workbook plus a separate CAT retrieval exercise.
     # Validate its actual teaching tasks rather than requiring legacy mockup labels.
     if path.name == "bus311-intro-m03-l01-slides.html":

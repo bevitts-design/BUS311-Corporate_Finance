@@ -222,7 +222,7 @@ const homeHtml = `<!doctype html>
 <link rel="icon" href="data:,"><link rel="stylesheet" href="assets/index.css?v=${siteAssetVersion + (studyPrep ? "-prep" : "")}"></head>
 <body><a class="skip-link" href="#main-content">Skip to course content</a>
 <header class="site-header">
-  <div class="header-bar"><a class="course-mark" href="./">${esc(courseMap.course.code)}</a><nav aria-label="Course navigation">${studyPrep ? `<a href="${esc(studyPrep.path)}">${esc(studyPrep.title)}</a>` : ''}<a href="#course-units">Course units</a><a href="#course-guide">Course guide</a></nav></div>
+  <div class="header-bar"><a class="course-mark" href="./">${esc(courseMap.course.code)}</a><nav aria-label="Course navigation">${studyPrep ? `<a href="${esc(studyPrep.path)}">${esc(studyPrep.title)}</a>` : ''}<a href="#course-units">Course units</a><a href="#course-guide">Course guide</a>${courseMap.course.officeHours ? `<a href="${esc(courseMap.course.officeHours.path)}">${esc(courseMap.course.officeHours.label)}</a>` : ''}</nav></div>
   <div class="hero-grid">
     <div class="hero-copy"><img class="hero-illustration" src="assets/bus311-finance-judgment-hero.jpg" alt="Financial statements and an Excel-style worksheet feed a cash-flow line into a CFO and Board recommendation." width="1200" height="800" decoding="async"><div class="hero-copy-content"><p class="eyebrow">${esc(term.label)} · ${esc(term.meetingPattern)}</p><h1>${esc(courseMap.course.title)}</h1><p class="hero-tagline">${esc(courseMap.course.tagline)}</p><p class="hero-promise">${esc(courseMap.course.studentPromise)}</p><div class="hero-actions"><a class="lessons-jump" href="#course-units">Explore the course units <span aria-hidden="true">↓</span></a></div></div></div>
   </div>
